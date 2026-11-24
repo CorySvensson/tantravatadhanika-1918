@@ -1,0 +1,85 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "heading",
+  "deva": "श्रीसंविद्वपुषे शंकराय नमः अथ तन्त्रवटधानिका । श्रीमदभिनवगुप्ताख्याचार्यविशेषविरचिता ।",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "four centred lines at head of the first text page (invocation, 'अथ', title in large type, author line); ornament rule between title and author line; page number not printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "heading",
+  "deva": "प्रथममाह्निकम् ।",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "centred, followed by ornament"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": "१",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्रणम्य गुरुमीशानं सत्तन्त्रवटधानिका । मयाभिनवगुप्तेन स्वशक्त्युद्दीप्तये कृता ॥ १ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [
+   "footnote: सूक्ष्मामिनवेति, the letter after the second vertical could be भ (सूक्ष्माभिनवेति); the footnote type is small and the scan shows a plain म shape"
+  ],
+  "notes": [
+   "'प्त' in गुप्तेन and उद्दीप्तये is the press ligature that resembles स; read as प्त by its cross-stroke (cf. स in सत्त-)"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० २",
+    "text": "ख० पु० सूक्ष्मामिनवेति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "printed_number": "२",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अज्ञानं बन्धने हेतुर्बन्धनं हि पुनर्भवः । पुनर्भवश्च देहादौ वेद्ये स्वात्मत्वनिश्चयात् ॥ २ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": "३",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अहं सुकृतकारीति स्वर्गादौ भोक्तृता मम । इत्यादिदेहतादात्म्यात्स्वर्गावीच्यादिषूद्भवः ॥ ३ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ }
+]
