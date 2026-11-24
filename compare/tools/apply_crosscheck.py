@@ -13,5 +13,5 @@ for x in rows:
     r['deva'] = r['deva'].replace(x['established'], x['corrected_to'])
     r.setdefault('decisions', []).append(x['id'])
     r.setdefault('notes', []).append(f"[X] {x['id']}: {x['page_shows']}")
-json.dump(recs, open('established/text.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+open('established/text.json', 'w', encoding='utf-8').write(json.dumps(recs, ensure_ascii=False, indent=1) + '\n')
 print('applied', len(rows))
