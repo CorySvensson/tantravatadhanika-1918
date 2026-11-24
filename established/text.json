@@ -1,0 +1,1813 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "other",
+  "deva": "श्रीसंविद्वपुषे शंकराय नमः",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "invocation line above the title; printed page number not shown on this page (first page of text)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 1
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "heading",
+  "deva": "अथ तन्त्रवटधानिका । श्रीमदभिनवगुप्ताख्याचार्यविशेषविरचिता ।",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "title block: 'अथ' on its own line, title in large type, then an ornamental rule, then the author line"
+  ],
+  "footnotes": [],
+  "source_unit_A": 2
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "heading",
+  "deva": "प्रथममाह्निकम् ।",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 3
+ },
+ {
+  "n": 4,
+  "printed_number": "1",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्रणम्य गुरुमीशानं सत्तन्त्रवटधानिका । मयाभिनवगुप्तेन स्वशक्त्युद्दीप्तये कृता ॥ १ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [
+   "प्त in 'गुप्तेन' and 'दीप्तये' is the font's प्त ligature, which resembles स; compared with plain स in 'सत्तन्त्र' on the same line (crop passA/crops/p080_v1_gupta_vs_sa.png); read as प्त",
+   "footnote: in 'सूक्ष्मामिनवेति' the letter after 'सूक्ष्मा' looks like मि but could be भि (crop passA/crops/p080_fn1.png)"
+  ],
+  "notes": [
+   "footnote 'पं० २' refers to the second printed line of the page, i.e. the second half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० २",
+    "text": "ख० पु० सूक्ष्मामिनवेति पाठः ।"
+   }
+  ],
+  "source_unit_A": 4
+ },
+ {
+  "n": 5,
+  "printed_number": "2",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अज्ञानं बन्धने हेतुर्बन्धनं हि पुनर्भवः । पुनर्भवश्च देहादौ वेद्ये स्वात्मत्वनिश्चयात् ॥ २ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 5
+ },
+ {
+  "n": 6,
+  "printed_number": "3",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अहं सुकृतकारीति स्वर्गादौ भोक्तृता मम । इत्यादिदेहतादात्म्यात्स्वर्गावीच्यादिषूद्भवः ॥ ३ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 6
+ },
+ {
+  "n": 7,
+  "printed_number": "4",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतोऽनात्मनि देहादौ गलिते स्वात्मनिश्चये । घटादिवदनात्मेति देहादिं स्थितमप्यमुम् ॥ ४ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "'देहादिं' printed with anusvāra over दि"
+  ],
+  "footnotes": [],
+  "source_unit_A": 7
+ },
+ {
+  "n": 8,
+  "printed_number": "5",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "पश्यतः पूर्वसंस्कारक्षयाद्देहे क्षयं गते । अन्योचितस्वसंस्काराभावाद्देहः कथं भवेत् ॥ ५ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 8
+ },
+ {
+  "n": 9,
+  "printed_number": "6",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "देहाभावेऽपि वै तस्य प्राणधीशून्यगोचरे । आत्मसंस्कारसद्भावे भवेत्तद्रूपता परम् ॥ ६ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 9
+ },
+ {
+  "n": 10,
+  "printed_number": "7",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्राणादावपि तु ध्वस्ते स्वात्मभावे परिस्फुटम् । सर्वावच्छेदहीनं तदात्मतत्त्वं प्रकाशते ॥ ७ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 10
+ },
+ {
+  "n": 11,
+  "printed_number": "8",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अनवच्छिन्नरूपत्वादसंवेद्यं तदुच्यते । अवच्छेदाज्जडं वेद्यमन्याधीनप्रकाशकम् ॥ ८ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 11
+ },
+ {
+  "n": 12,
+  "printed_number": "9",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "स्वप्रकाशैकरूपत्वाद्भावात्मत्वेन भासनात् । तथात्वेऽपि स्वतन्त्रत्वाच्छक्तिमान्स शिवः स्मृतः ॥ ९ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: 'स्मृतः॥९॥'"
+  ],
+  "footnotes": [],
+  "source_unit_A": 12
+ },
+ {
+  "n": 13,
+  "printed_number": "10",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "सर्वात्मभूतः सर्वाध्वसमुत्तीर्णः स्वतन्त्रकः । स्वशक्त्या भासितानन्तविश्वः स परमेश्वरः ॥ १० ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 13
+ },
+ {
+  "n": 14,
+  "printed_number": "11",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "स एष सत्यतो मुक्तः सर्वावच्छेदवर्जनात् । अन्ये न तत्त्वतो मुक्ता अवच्छेदांशसंभवात् ॥ ११ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 14
+ },
+ {
+  "n": 15,
+  "printed_number": "12",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतो यावन्न सर्वस्मिन्वेद्ये वेद्यतया गतिः । तावद्वेद्यांश एकस्मिन्भवेत्स्वात्मत्वनिश्चयः ॥ १२ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 15
+ },
+ {
+  "n": 16,
+  "printed_number": "13",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यदा तु धरणीतत्त्वाच्छिवान्तं तत्त्वपञ्जरम् । अवच्छिन्नं भवेद्वेद्यमनन्योन्यात्मकं स्फुरत् ॥ १३ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 16
+ },
+ {
+  "n": 17,
+  "printed_number": "14",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदा तावति संवेद्यजाते वेदकमस्य यत् । इयतस्तदवच्छेदहीनं भाति परं शिवम् ॥ १४ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 17
+ },
+ {
+  "n": 18,
+  "printed_number": "15",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तत्प्रकाशं प्रमातृत्वान्नेतरन्मेयभावतः । मेयत्वमस्यावच्छेदात्स ह्यवच्छेदके सति ॥ १५ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 18
+ },
+ {
+  "n": 19,
+  "printed_number": "16",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदेवं च धरातत्त्वाच्छिवान्तं मातृ नेतरत् । अमातृभावादेवान्यदप्रकाशात्मकं स्थितम् ॥ १६ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 19
+ },
+ {
+  "n": 20,
+  "printed_number": "17",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अप्रकाशं च नास्त्येव सत्ता प्राकाश्यमेव हि । ततश्चायं प्रकाशत्वात्स्वयं सत्तास्य नोचिता ॥ १७ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 20
+ },
+ {
+  "n": 21,
+  "printed_number": "18",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "पराधीनैव सत्तास्य पराधीनप्रकाशनः । परिच्छेदप्रकाशस्तत्सोऽपि तत्तुल्य एव यत् ॥ १८ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 21
+ },
+ {
+  "n": 22,
+  "printed_number": "19",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतः प्रकाशाधीना चेत्सत्तास्मिन्सार्वकालिकी । नूनं प्रकाश एवास्ति योऽवच्छेदविवर्जितः ॥ १९ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 22
+ },
+ {
+  "n": 23,
+  "printed_number": "20",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तत्र प्रकाशे भान्त्येते स्वावच्छेदनियन्त्रिताः । भावाः प्रकाशस्वातन्त्र्याद्विचित्राकारबृंहिताः ॥ २० ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 23
+ },
+ {
+  "n": 24,
+  "printed_number": "21",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यथा च तेऽवभासन्ते तथा तदुचिताः पुनः । तेषां प्रकाशका भान्ति सुरान्तास्तिर्यगादयः ॥ २१ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 24
+ },
+ {
+  "n": 25,
+  "printed_number": "22",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्रकाशकत्वाच्चैतेषां शिवात्मत्वेऽपि सुस्फुटे । वेद्याश्चान्योन्यतश्चायमवच्छेदोऽस्ति यत्नतः ॥ २२ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'यत्नतः': the त्न ligature is small and blurred at the scan's resolution (crop passA/crops/p082_v22_yatnatah.png)"
+  ],
+  "notes": [
+   "footnote 'पं० ६' = sixth printed line of the page = second half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० ६",
+    "text": "ख० पु० वेद्यादन्योन्यत इति पाठः ।"
+   }
+  ],
+  "source_unit_A": 25
+ },
+ {
+  "n": 26,
+  "printed_number": "23",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अप्रकाशत्वमप्यस्ति तत्प्रकाशप्रकाश्यताम् । गतास्ते पशवो भान्ति शिवस्यैव स्वशक्तितः ॥ २३ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 26
+ },
+ {
+  "n": 27,
+  "printed_number": "24",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अवच्छेदांश एतेषां स्वप्रकाशश्च यः स्फुटः । स विचित्रस्वभावत्वाद्देहप्राणादितां गतः ॥ २४ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 27
+ },
+ {
+  "n": 28,
+  "printed_number": "25",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "देहादेरपि वैचित्र्याद्देवतिर्यङ्मनुष्यता । वैचित्र्यान्तरतोऽत्रापि चैत्रमैत्रादिरूपता ॥ २५ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 28
+ },
+ {
+  "n": 29,
+  "printed_number": "26",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यथा च पशवो भान्ति तथा केचन तां निजाम् । अप्रकाशदशां घ्नन्ति देहप्राणतदात्मताम् ॥ २६ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'घ्नन्ति': conjunct घ्न read from its ligature shape (crop passA/crops/p082_v26_27.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 29
+ },
+ {
+  "n": 30,
+  "printed_number": "27",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "ते प्रबुद्धाश्च पतयो जीवन्मुक्ता महर्षयः । तेषां तत्तारतम्येन गुरुशिष्यादिता स्थिता ॥ २७ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'प्रबुद्धाश्च': ब vs व judged by the inner notch, matching ब of 'बन्धने' on scan p. 80 (crop passA/crops/p082_v27_prabuddha.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 30
+ },
+ {
+  "n": 31,
+  "printed_number": "28",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदेवं भेदभोक्तृत्वं सृष्टिस्तत्स्थिरता स्थितिः । अंशेन न्यक्क्रिया तस्य संहारोऽनुग्रहः पुनः ॥ २८ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 31
+ },
+ {
+  "n": 32,
+  "printed_number": "29",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अप्रकाशदशाध्वंसस्तदुपायैकलग्नता । हृदयान्निन्दनं तस्य तत्सेवा तत्तिरोहितिः ॥ २९ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'हृदयान्निन्दनं': the न्नि cluster is cramped (crop passA/crops/p082_v29.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 32
+ },
+ {
+  "n": 33,
+  "printed_number": "30",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "एवंविधं पञ्चकृत्यं भासयन्परमेश्वरः । यदाभाति तदेवास्य चित्त्वमैश्वर्यमुच्यते ॥ ३० ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 33
+ },
+ {
+  "n": 34,
+  "printed_number": "31",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तथाविधप्रकाशांशध्वंसः कस्याप्युपायतः । विनैव कस्य चिच्चित्रैरुपायैः संस्क्रियादिभिः ॥ ३१ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "'कस्य चिच्चित्रैः' printed as two words with a space after 'कस्य'"
+  ],
+  "footnotes": [],
+  "source_unit_A": 34
+ },
+ {
+  "n": 35,
+  "printed_number": "32",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदेवं वेद्यरूपत्वाद्बोद्धृत्वं बन्धमुक्तता । इयतः सकलस्यात्मा प्रकाशोऽभ्यधिकस्ततः ॥ ३२ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "a slight type gap between 'बोद्धृ' and 'त्वं'; treated as one word (crop passA/crops/p083_v32.png)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 35
+ },
+ {
+  "n": 36,
+  "printed_number": "33",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "सर्वातिरिक्तः सर्वात्मा स्वतन्त्रः सर्वशक्तिकः । सर्वपूर्णोऽनवच्छिन्नप्रकाशो भैरवः पुनः ॥ ३३ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 36
+ },
+ {
+  "n": 37,
+  "printed_number": "34",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यद्रूपत्वं परा मुक्तिः पुनरावृत्तिवर्जिता । अन्यास्तु धीप्राणशून्यधियो जन्मक्षयोचिताः ॥ ३४",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "verse number printed '॥३४' at the right edge of the scanned image; no closing ॥ is visible there (cut by the scan edge or not printed)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 37
+ },
+ {
+  "n": 38,
+  "printed_number": "35",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "शून्यं धीः प्राण इत्येतत्सृज्यते क्षीयतेऽपि च । स्थैर्यमस्य परं देहापेक्षया न तु तत्त्वतः ॥ ३५ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 38
+ },
+ {
+  "n": 39,
+  "printed_number": "36",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतः षट्त्रिंशदन्तःस्थे तत्त्वे स्वात्मत्वनिश्चयात् । वेद्यांशे मुक्तिरस्य स्यादावृत्तिः सोर्ध्वतः परम् ॥ ३६",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "verse number printed '॥३६' at the right edge of the scanned image; no closing ॥ visible (cut by the scan edge or not printed)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 39
+ },
+ {
+  "n": 40,
+  "printed_number": "37",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यदा समस्तवेद्यांशसमुत्तीर्णं परं महः । भाति मुक्तस्तदैवासौ भैरवः परमः स्मृतः ॥ ३७ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [
+   "footnote: abbreviation circle after 'पु' not visible (crop passA/crops/p083_fn1.png); digit १ of the marker printed in a variant form"
+  ],
+  "notes": [
+   "'समुत्तीर्णं': repha with bindu inside its hook (crop passA/crops/p083_v37.png)"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १२",
+    "text": "ख० पु भैरवः परमेश्वर इति पाठः ।"
+   }
+  ],
+  "source_unit_A": 40
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां प्रथममाह्निकम् ॥ १ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "colophon in smaller type, two lines centred"
+  ],
+  "footnotes": [],
+  "source_unit_A": 41
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "ahnika": 2,
+  "kind": "heading",
+  "deva": "द्वितीयमाह्निकम् ।",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "no running head or page number is printed on this page (āhnika opening); printed page 5 inferred from the sequence 4 (scan 83) and 6 (scan 85)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 42
+ },
+ {
+  "n": 43,
+  "printed_number": "1",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "उपायैर्न शिवो भाति भान्ति ते तत्प्रसादतः । स एवाहं स्वप्रकाशो भासे विश्वस्वरूपकः ॥ १ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "footnote १: 'आचार्याद्वि-' read as द्वि; the conjunct is small (crop passA/crops/p084_fn1_line3.png)"
+  ],
+  "notes": [
+   "a small superscript footnote numeral १ stands above the initial उ (it is the reference for footnote १, not an anusvāra) (crop passA/crops/p084_v1_upayair.png)",
+   "established f001: footnote १: p84 footnote 1: curly quotes ‘ ’ printed (B); line-end hyphens in उप-|न्यस्त and द्वि-|भिन्नो are line-break hyphens and are removed (CONVENTIONS); line 3 ends द्वि- (द्व as in पद्यद्वयं, line 1), so the word is आचार्याद्विभिन्नो (A), not द्भिन्नो (B). Marker and attachment (verse 2.1) agree in both passes"
+  ],
+  "footnotes": [
+   {
+    "marker": "१",
+    "text": "‘उपायैर्न शिवो भाति’ इत्यादि पद्यद्वयं तन्त्रालोके ( २ आ० २ पद्यटीकायां ) यदुक्तमितीयता ग्रन्थकृन्नामानुद्दिश्य यत्प्रमाणरूपेणोपन्यस्तमतोऽनुमीयते एतद्ग्रन्थकृदभिनवगुप्तः प्रसिद्धाभिनवगुप्ताचार्याद्विभिन्नो राजानकजयरथाचार्यात्पौर्वकालिकश्च संभवतीति ।"
+   }
+  ],
+  "source_unit_A": 43
+ },
+ {
+  "n": 44,
+  "printed_number": "2",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्याकर्ण्य गुरोर्वाक्यं सकृत्केचन निश्चिताः । विना भूयोऽनुसंधानं भान्ति संविन्मयाः स्थिताः २",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "verse number '२' printed at the right edge of the scanned image with no daṇḍas visible (cut by the scan edge or not printed)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 44
+ },
+ {
+  "n": 45,
+  "printed_number": "3",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "यथादर्शे घटादीनां स्थितिर्मिश्रेतरात्मिका । चिदात्मनि तथामीषां भावानां चित्ररूपिणी ॥ ३ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "'यथादर्शे' and 'स्थितिर्मिश्रेतरात्मिका': the repha heads sit close to the e-sign / i-sign and could be mistaken for anusvāra; read as repha only (crop passA/crops/p084_v3.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 45
+ },
+ {
+  "n": 46,
+  "printed_number": "4",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "आदर्शस्तु जडत्वान्न स्वतन्त्रो भासते यथा । अहंप्रकाशरूपत्वात्स्वतन्त्रो भासते तथा ॥ ४ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 46
+ },
+ {
+  "n": 47,
+  "printed_number": "5",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्येवं गुरुतः श्रुत्वा वाक्यं तद्भावनाक्रमात् । भूयोभूयोऽनुसंधानात्कोऽपि याति शिवात्मताम् ॥ ५",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "verse number printed '॥५' at the right edge of the scanned image; no closing ॥ visible"
+  ],
+  "footnotes": [],
+  "source_unit_A": 47
+ },
+ {
+  "n": 48,
+  "printed_number": "6",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "नाहं देहात्मको नाहं कर्माधीनो न मे मलः । नान्येन प्रेरितोऽस्मीति किं त्वेतद्विपरीतकम् ॥ ६ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 48
+ },
+ {
+  "n": 49,
+  "printed_number": "7",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्थं विकल्पं संस्कृत्य स्पष्टविद्यात्मतां नयन् । कश्चिद्याति समावेशं धन्यः श्रीगुरुवाक्यतः ॥ ७ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 49
+ },
+ {
+  "n": 50,
+  "printed_number": "8",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "स्वप्रकाशं समस्तात्मतत्त्वं मात्रादिकं त्रयम् । अन्तःकृत्य स्थितं ध्यायेद्धृदयानन्दधामनि ॥ ८ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "footnote 'पं० १६' = 16th verse line of the page = second half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १६",
+    "text": "ख० पु० स्थितिं ध्यायेदिति पाठः ।"
+   }
+  ],
+  "source_unit_A": 50
+ },
+ {
+  "n": 51,
+  "printed_number": "9",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तद्वादशमहाशक्तिरश्मिचक्रेश्वरं विभुम् । व्योमभिर्निःसरद्बाह्ये ध्यायेत्सृष्टिं स्थितो दधत् ॥ ९ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "'निःसरद्बाह्ये': the conjunct could be द्वा or द्बा at this resolution (crop passA/crops/p084_v9.png)"
+  ],
+  "notes": [
+   "verse number printed tight: 'दधत्॥९॥'",
+   "established d001: B -> तद्वादशमहाशक्तिरश्मिचक्रेश्वरं; p84 v2.9: the conjunct after त is one द्व glyph, identical in build to the certain द्व of तद्विपरीतकम् (same page, v2.6) and द्वितीयमाह्निकम्; no second द. Printed तद्वादश; sic (expected तद्द्वादश)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 51
+ },
+ {
+  "n": 52,
+  "printed_number": "10",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "पश्चाद्ग्रस्तसबाह्यान्तर्भावमज्ञानमात्मनि । विश्राम्येत्पुनरप्येवं ध्यानाभ्यासात्प्रथात्मनः ॥ १० ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 52
+ },
+ {
+  "n": 53,
+  "printed_number": "11",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "प्राणो बोधमयः पूर्वं तत उल्लसति स्फुटम् । मेयं पूरयते तेन स क्रमैक्यं प्रपद्यते ॥ ११ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [
+   "'पूर्वं': repha and anusvāra above व are faint; at 600 dpi both a dot and a repha hook are visible (crop passA/crops/p085_v11_purve_600.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 53
+ },
+ {
+  "n": 54,
+  "printed_number": "12",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तदेव संजिहीर्षेत संहृत्यापूर्णतां नयेत् । एतावदनुसंधत्ते सप्त विश्रान्तयस्त्विमाः ॥ १२ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "established d002: B -> संजिहीर्षेत; p85 v2.12: over ष one plain e-stroke plus the repha hook (as the repha of पूर्णतां, same line); not the stacked double stroke of the ai-sign in संघजैरेक / क्रमैक्यं on the same page"
+  ],
+  "footnotes": [],
+  "source_unit_A": 54
+ },
+ {
+  "n": 55,
+  "printed_number": "13",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "उन्मिषत्तोन्मिषितता संघजैरेकविंशतिः । आनन्द उद्भवः कम्पो निद्रा................. ॥ १३ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "printed lacuna: a dotted leader of 17 dots (in groups) after 'निद्रा', transcribed as 17 full stops (crop passA/crops/p085_v13_lacuna.png)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 55
+ },
+ {
+  "n": 56,
+  "printed_number": "14",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तत्रोत्तरोत्तरावेशभेदात्पञ्चोत्तरं च यत् । तत्रापि त्रितयं मुख्यं सृष्टिसंहारबीजकम् ॥ १४ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "established d003: B -> तत्रोत्तरोत्तरावेशभेदात्पञ्चोत्तरं; p85 v2.14: the conjunct has the ञ-head with flat base of the certain ञ्च in पञ्च भूतानि / पञ्चधा (p86), not the long slanting bar of the certain श्च in पश्चाद्ग्रस्त (p85 first line)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 56
+ },
+ {
+  "n": 57,
+  "printed_number": "15",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "योगिनीहृदयानन्दव्योमभूसंप्रदायतः । अव्यक्तेतरयुग्मात्मलिङ्गतादात्म्ययोगतः ॥ १५ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "footnote 'पं० १२' = 12th verse line of the page = second half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १२",
+    "text": "ख० पु० तादात्म्यनिश्चय इति पाठः ।"
+   }
+  ],
+  "source_unit_A": 57
+ },
+ {
+  "n": 58,
+  "printed_number": "16",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "श्रीमदाचार्यचक्रस्थो मन्त्रवीर्यं तदुत्तमम् । अष्टोत्तरशताविष्टं मन्त्राः प्राणपथे यतः ॥ १६ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 58
+ },
+ {
+  "n": 59,
+  "printed_number": "17",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "एवं धीप्राणसंघट्टद्वारेणान्तः समाविशन् । शाम्भवीं परमां धारामाणवेन प्रपद्यते ॥ १७ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 59
+ },
+ {
+  "n": 60,
+  "printed_number": "18",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तदेवं त्रिविधं प्राप्य गुरोरावेशमुत्तमम् । गुरुमभ्यर्चयेद्धीमान्देहसर्वस्वदानतः ॥ १८ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 60
+ },
+ {
+  "n": 61,
+  "printed_number": "19",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "नैनं प्रकोपयेन्नास्य वाक्यं किंचन लङ्घयेत् । अविचारितमस्याज्ञां कुर्याज्ज्ञानं स्थिरं तथा ॥ १९ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 61
+ },
+ {
+  "n": 62,
+  "printed_number": null,
+  "ahnika": 2,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां द्वितीयमाह्निकम् ॥ २ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "colophon in smaller type, two lines centred, followed by a short rule"
+  ],
+  "footnotes": [],
+  "source_unit_A": 62
+ },
+ {
+  "n": 63,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "heading",
+  "deva": "तृतीयमाह्निकम् ।",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "no running head or page number printed on this page (āhnika opening); printed page 7 inferred from sequence; heading followed by an ornamental rule"
+  ],
+  "footnotes": [],
+  "source_unit_A": 63
+ },
+ {
+  "n": 64,
+  "printed_number": "1",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "एवमाभ्यन्तरी सत्ता शिवतादात्म्यदायिनी । यथा भवेत्तथा प्रोक्तं बाह्येदानीं निगद्यते ॥ १ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "established d004: B -> बाह्येदानीं; p86 v3.1: counter split by the inner diagonal into an upper-right wedge and a small lower-left hole, as in the certain ब of बीजकम्/बोधमयः/सबाह्य (p85); certain व on p86 (एवम्, शिवता) has one wide oval counter (about 21 px vs about 10 px wide at 300 dpi). No sic (pass A's sic note withdrawn)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 64
+ },
+ {
+  "n": 65,
+  "printed_number": "2",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "बाह्यो भेदो द्विधा दृष्टः क्रियातो रूपतस्तथा । एकस्मिन्नपि कालात्मा तत्राद्यो देशतः परम् ॥ २ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "established d005: B -> बाह्यो; p86 v3.2: diagonal-cut counter with a separate small lower-left hole, the ब pattern (cf. certain ब p85); not the single wide oval of certain व (एवम्, शिवता p86). No sic"
+  ],
+  "footnotes": [],
+  "source_unit_A": 65
+ },
+ {
+  "n": 66,
+  "printed_number": "3",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "क्रिया स्वात्मपरिस्पन्दस्ततः प्राणोऽथ तत्कृतम् । कालवैचित्र्यमित्येवं संवित्स्पन्दाधिकं नहि ॥ ३ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "'नहि' printed as one word"
+  ],
+  "footnotes": [],
+  "source_unit_A": 66
+ },
+ {
+  "n": 67,
+  "printed_number": "4",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यथा संविद्घटात्मासौ चिदात्मेति तरङ्गिता । शक्तिस्तथा विचित्रोऽयं सृष्टिसंहारविभ्रमः ॥ ४ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 67
+ },
+ {
+  "n": 68,
+  "printed_number": "5",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "स्वप्नसंकल्पमायांशक्रियावैचित्र्यचित्रितः । विचित्रः काल एकोऽयं संसारस्पन्द ईदृशः ॥ ५ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 68
+ },
+ {
+  "n": 69,
+  "printed_number": "6",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "प्राकृतं पार्थिवं वैश्वं शाक्तं चाण्डचतुष्टयम् । विचित्रदेशभुवनतत्त्वात्मकमिदं स्फुरत् ॥ ६ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "'शाक्तं' printed with anusvāra (crop passA/crops/p086_v6_sakta.png)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 69
+ },
+ {
+  "n": 70,
+  "printed_number": "7",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ममैवान्तरतः सर्वदेशकालात्मिकां भिदाम् । अन्तःकृत्याहमेवैक इति ज्ञानाद्विमुक्तता ॥ ७ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 70
+ },
+ {
+  "n": 71,
+  "printed_number": "8",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यावद्विचित्रं बाह्यं हि तन्न षट्त्रिंशतः परम् । मानसं वेत्ति विश्रान्त्या विना संविन्मयं यतः ॥ ८ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "a wider space is printed between 'विना' and 'संविन्मयं'; number printed tight '॥८॥' (crop passA/crops/p086_v8.png)",
+   "established d006: B -> बाह्यं; p86 v3.8: upper-right wedge plus a small separate lower-left hole (about 8 px), the ब pattern; certain व on the page has a single oval about 21 px wide. No sic"
+  ],
+  "footnotes": [],
+  "source_unit_A": 71
+ },
+ {
+  "n": 72,
+  "printed_number": "9",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "कठिनं द्रवमत्युष्णं स्पर्शं च सावकाशतः । पञ्च भूतानि चित्राणि तन्मात्राणि तु तद्गुणाः ॥ ९ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "'स्पर्शं': repha with a bindu inside its hook over श, i.e. repha + anusvāra (crop passA/crops/p086_v9_sparsam_600.png)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 72
+ },
+ {
+  "n": 73,
+  "printed_number": "10",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गन्धो रसो रूपमथ स्पर्शः शब्दो विशेषकः । एतेषां ग्राहकं चाक्षं पञ्चधा ज्ञानशक्तिजम् ॥ १० ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "no footnotes on scan p. 86"
+  ],
+  "footnotes": [],
+  "source_unit_A": 73
+ },
+ {
+  "n": 74,
+  "printed_number": "11",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "क्रियाशक्त्युत्थमन्यच्च तत्कर्मेन्द्रियपञ्चकम् । संकल्पनिश्चयौ मानस्तदन्तःकरणत्रयम् ॥ ११ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "'मानस्तद' printed as such (expected perhaps 'मानसस्तद' or 'मानं तद'); recorded as printed"
+  ],
+  "footnotes": [],
+  "source_unit_A": 74
+ },
+ {
+  "n": 75,
+  "printed_number": "12",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इयतो वेद्यजातस्य यदभिन्नं वपुः पुरा । तत्प्रधानमियद्वेद्यं जडं तद्वेदकः पुमान् ॥ १२ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'यदभिन्नं': the descending tail on द is the font's normal द, not a virāma (compare द in 'भावदर्शनं' v. 15) (crop passA/crops/p087_v12_yadbhinnam_600.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 75
+ },
+ {
+  "n": 76,
+  "printed_number": "13",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "सोऽप्रकाशप्रकाशात्मा षट्कञ्चुकपरिष्कृतः । किंचित्करोति जानाति तच्चेदं शक्तिमानिह ॥ १३ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 76
+ },
+ {
+  "n": 77,
+  "printed_number": "14",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यतोऽस्मि सोऽधुनैवैते कला विद्या सरक्तयः । कालश्च सर्वतत्त्वानां पूर्णभूमिर्निशा स्पृहा ॥ १४ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'विद्या सरक्तयः': a space is printed after 'विद्या'; the ā-stroke of विद्या is slightly detached (crops passA/crops/p087_v14.png, passA/crops/p087_v14_vidya_600.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 77
+ },
+ {
+  "n": 78,
+  "printed_number": "15",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "अप्रकाशांशगलने प्रकाशस्य स्फुटा स्थितिः । प्रकाशदर्पणे भावदर्शनं तदभेदतः ॥ १५ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'तदभेदतः': द with the font's normal descending tail, not a virāma (crop passA/crops/p087_v15_tadbhedatah_600.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 78
+ },
+ {
+  "n": 79,
+  "printed_number": "16",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "भावानां भासनं शुद्धः प्रकाश इति पञ्चधा । विद्यातत्त्वादा शिवान्तं तदभिन्नः परः शिवः ॥ १६ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: 'शिवः॥१६॥' (crop passA/crops/p087_v16.png)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 79
+ },
+ {
+  "n": 80,
+  "printed_number": "17",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "उपदेश्यतया सोऽपि स्यादवच्छेदभागतः । अष्टात्रिंशं परं धाम यत्रेदं विश्वकं स्फुरत् ॥ १७ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 80
+ },
+ {
+  "n": 81,
+  "printed_number": "18",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "प्रत्येकमपि भावस्य यो भेदो ज्ञातृभेदतः । यथा घटं वेद्मि तथा मया ज्ञातं शिवेन वा ॥ १८ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "footnote 'पं० १५' = 15th verse line of the page = first half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १५",
+    "text": "ख० पु० मपि तत्त्वस्य य इति पाठः ।"
+   }
+  ],
+  "source_unit_A": 81
+ },
+ {
+  "n": 82,
+  "printed_number": "19",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इत्येवं स्वात्मनः सर्वमन्तः पश्यन्स्वसंविदा । गलिताशेषभेदांशो भैरवीभावमश्नुते ॥ १९ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 82
+ },
+ {
+  "n": 83,
+  "printed_number": "20",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इयद्यदुक्तं तत्कोऽपि स्वयमेवाववुध्यते । कश्चिद्गुरूपदेशेन शास्त्राद्वाथ द्वयात्रयात् ॥ २० ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'स्वयमेवाववुध्यते': the letter before ु shows no clear inner diagonal and is recorded as व; it may be a worn ब (crop passA/crops/p087_v20_avabudhyate_600.png)",
+   "'द्वयात्रयात्': a single त्र is printed (crop passA/crops/p087_v20_avabudhyate_600.png)"
+  ],
+  "notes": [
+   "sic: printed वाववुध्यते (expected वावबुध्यते)",
+   "established d007: A -> स्वयमेवाववुध्यते; p87 v3.20: the letter before ु has one undivided wide oval counter, the same as the certain व of अव- immediately before it and of शिवेन वा (same page), and lacks the split counter of ब (d006, बीजकम्). Printed वाववुध्यते; sic (expected वावबुध्यते); a worn ब cannot be excluded at 96 ppi"
+  ],
+  "footnotes": [],
+  "source_unit_A": 83
+ },
+ {
+  "n": 84,
+  "printed_number": "21",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुरोस्त्वभ्यस्तविज्ञानो दीक्षया स विमुच्यते । दीक्षा च सामयी नाम मन्त्रतादात्म्यदायिनी ॥ २१ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: '॥२१॥'"
+  ],
+  "footnotes": [],
+  "source_unit_A": 84
+ },
+ {
+  "n": 85,
+  "printed_number": "22",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "चर्याक्रमेण देहान्ते सम्यक्समयपालनात् । सा च सर्वाध्वसंपूर्णमात्रसंविदभेदिता ॥ २२ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "'सम्यक्समय': क्स printed as a conjunct (half क) (crop passA/crops/p087_v22_samyak_600.png)",
+   "last verse on scan p. 87"
+  ],
+  "footnotes": [],
+  "source_unit_A": 85
+ },
+ {
+  "n": 86,
+  "printed_number": "23",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुरुणानुग्रहधिया शिष्ये यदवलोकनम् । पौत्रिकी सा पुनश्चर्यामात्रेण प्रायणे यया ॥ २३ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 86
+ },
+ {
+  "n": 87,
+  "printed_number": "24",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "परं शिवत्वमभ्येति विनापि ज्ञानयोगतः । सा च क्रमात्क्रमं शिष्यचितेः शिवनियोजनम् २४",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "verse number '२४' printed without daṇḍas (line full to the margin)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 87
+ },
+ {
+  "n": 88,
+  "printed_number": "25",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "अतिक्रम्य तु षट्त्रिंशदन्तमध्वानमादरात् । सास्वस्थे प्राप्तमृत्यौ वा मृते दूरस्थ एव वा ॥ २५ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "'प्राप्तमृत्यौ': the conjunct after प्रा is the font's प्त ligature, which closely resembles स (same glyph as in 'गुप्ता' of the running head on this page); alternative reading 'प्रासमृत्यौ' (crop passA/crops/p088_v25_praptamrtyau_600.png)",
+   "'सास्वस्थे' printed as one unit without space"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 88
+ },
+ {
+  "n": 89,
+  "printed_number": "26",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुर्वन्तेवासितद्बन्धुमुखोत्थाच्छक्तिपाततः । स्थावरेष्वथ दीक्षा हि पशुष्वपि निरूपिता ॥ २६ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "'तद्बन्धु': the stacked conjunct may be द्ब or द्व; read द्ब (crop passA/crops/p088_v26_bandhu_600.png)"
+  ],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 89
+ },
+ {
+  "n": 90,
+  "printed_number": "27",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ते तु न ज्ञानहीनत्वात्साधका गुरवोऽपि वा । समस्तज्ञानसंभारपूर्णस्वात्मविकासतः ॥ २७ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 90
+ },
+ {
+  "n": 91,
+  "printed_number": "28",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "वाञ्छन्साधकतां नेयो निष्कामस्तु गुरूत्तमः । सर्वसंपूर्णकृत्यस्य स्वात्मार्थेऽनभिलाषिणः ॥ २८ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 91
+ },
+ {
+  "n": 92,
+  "printed_number": "29",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "पारिशेष्यात्परार्थैव ह्यनपाया क्रियेशवत् । नित्यं नैमित्तिकं चैव गुरुः समयिपुत्रके ॥ २९ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 92
+ },
+ {
+  "n": 93,
+  "printed_number": "30",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "द्वयेऽप्युपदिशेदाद्यः स्वयं नित्यमुपाचरेत् । नैमित्तिकं गुरुः कुर्यात्तच्च पर्वदिनार्चनम् ॥ ३० ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 93
+ },
+ {
+  "n": 94,
+  "printed_number": "31",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यत्र सिद्धाश्च खेचर्यः संकेतं चक्रिरे पुरा । पवित्रकविधिश्चान्यो यः समग्रं प्रपूरयेत् ॥ ३१ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "footnote 'पं० १७' = 17th verse line of the page = first half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १७",
+    "text": "क० पु० सिद्धाश्च ये चार्या इति पाठः ।"
+   }
+  ],
+  "source_unit_A": 94
+ },
+ {
+  "n": 95,
+  "printed_number": "32",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "नैमित्तिकं मुख्यकल्पं सर्वथा समुपाचरेत् । शक्तितद्वदभेदेन स्वानन्दात्मकवस्तुनि ॥ ३२ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 95
+ },
+ {
+  "n": 96,
+  "printed_number": "33",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "तद्रसासारधातूत्था क्रिया मुख्यो विधिस्त्वयम् । मासि मास्यथ वर्षे वा जन्ममध्येऽथ वा पुनः ॥ ३३ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: '॥३३॥'"
+  ],
+  "footnotes": [],
+  "source_unit_A": 96
+ },
+ {
+  "n": 97,
+  "printed_number": "34",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "मुख्येन विधिना वृत्तिस्तर्हि चर्या न पूरिता । अपूर्णचर्यायोगेन चर्यापायैकमुक्तिकः ॥ ३४ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "below the footnote on scan p. 88 a printer's signature mark '२' is printed (not part of the text)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 97
+ },
+ {
+  "n": 98,
+  "printed_number": "35",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "मुक्तो विघ्नं व्रजेत्तस्मात्सर्वथा पूरयेद्विधिम् । कश्चिदीशेच्छया सम्यगनाश्वस्तोऽपि चेतसा ॥ ३५ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: '॥३५॥'"
+  ],
+  "footnotes": [],
+  "source_unit_A": 98
+ },
+ {
+  "n": 99,
+  "printed_number": "36",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "निन्दन्नेव भजंश्चर्यां स तिरोहित उच्यते । निन्द्यमाने महामन्त्रविद्याचर्यादिकोपजम् ॥ ३६ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 99
+ },
+ {
+  "n": 100,
+  "printed_number": "37",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "पाप्मैषां पातयेद्घोरे यातनाधाम्नि सर्वथा । कस्यापि तु तिरोभूतवृत्तेरपि पुनर्निजम् ॥ ३७ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 100
+ },
+ {
+  "n": 101,
+  "printed_number": "38",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "हृदयं सम्यगाश्वासादविघ्नं शिवतां व्रजेत् । एवं धीप्राणसंवन्धादान्तराद्बाह्यतोऽपि च ॥ ३८ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "established d008: B -> धीप्राणसंवन्धादान्तराद्बाह्यतोऽपि; p89 v3.38: the lower member of the conjunct has a counter split into two holes (ब), unlike the single slit of the certain द्व in पूरयेद्विधिम् (same page). Only द्व/द्ब settled here; the agreed संवन्ध (both passes; single diagonal slit, between व and ब) is left as both passes read it, flagged for the human proofreader"
+  ],
+  "footnotes": [],
+  "source_unit_A": 101
+ },
+ {
+  "n": 102,
+  "printed_number": "39",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "चर्यया यः समावेशः स इहाणव उच्यते । तस्मिन्रूढः समभ्येति शाक्तमस्माच्च शांभवम् ॥ ३९ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'तस्मिन्रूढः': न् + रू ligature (crop passA/crops/p089_v39_tasminrudhah_600.png)"
+  ],
+  "notes": [
+   "verse number printed tight: '॥३९॥'"
+  ],
+  "footnotes": [],
+  "source_unit_A": 102
+ },
+ {
+  "n": 103,
+  "printed_number": "40",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ततः परं पूर्वसत्तां पररूढस्तु न त्यजेत् । उल्काहस्तो यथा कश्चित्प्राप्यमादाय तां त्यजेत् ४०",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "verse number '४०' printed without daṇḍas (line full to the margin)"
+  ],
+  "footnotes": [],
+  "source_unit_A": 103
+ },
+ {
+  "n": 104,
+  "printed_number": "41",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ज्ञानेन ज्ञेयमालोक्य तथा ज्ञानं त्यजेदिति । उक्तं श्रीकालपादादौ ज्ञाने नष्टे न तत्सदा ॥ ४१ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [],
+  "source_unit_A": 104
+ },
+ {
+  "n": 105,
+  "printed_number": "42",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ज्ञप्तिसाधनमेवोक्तं न ज्ञेयं परमं पदम् ॥ ४२ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'ज्ञप्ति': the conjunct after ज्ञ is the प्त ligature, very like स (compare स of the following 'सा'); alternative reading 'ज्ञसि' (crop passA/crops/p089_v42_43_jnapti_gupta_600.png)"
+  ],
+  "notes": [
+   "this numbered verse has only ONE printed line (a half-verse); no other line stands between '॥ ४१ ॥' and '॥ ४२ ॥'",
+   "footnote marker 'पं० १६': counting printed verse lines on this page, this half-verse is line 15 and v. 43a is line 16; the variant concerns the wording of this line, so it is recorded here"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १६",
+    "text": "क० पु० न ज्ञानं परमेति पाठः ।"
+   }
+  ],
+  "source_unit_A": 105
+ },
+ {
+  "n": 106,
+  "printed_number": "43",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "एषाभिनवगुप्तेन रचिता तन्त्रधानिका । हृद्भूमौ यस्य रूढा स शिवकल्पमहीरुहः ॥ ४३ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'गुप्तेन': प्त ligature resembling स (crop passA/crops/p089_v42_43_jnapti_gupta_600.png)"
+  ],
+  "notes": [
+   "'तन्त्रधानिका' printed here (not 'तन्त्रवटधानिका')"
+  ],
+  "footnotes": [],
+  "source_unit_A": 106
+ },
+ {
+  "n": 107,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां तृतीयमाह्निकम् ॥ ३ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "colophon in smaller type, two lines centred",
+   "'गुप्ता' with the प्त ligature"
+  ],
+  "footnotes": [],
+  "source_unit_A": 107
+ },
+ {
+  "n": 108,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "colophon",
+  "deva": "समाप्ता चेयं तन्त्रवटधानिका ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "closing line in larger type, centred, followed by a short rule; 'समाप्ता' with the प्त ligature"
+  ],
+  "footnotes": [],
+  "source_unit_A": 108
+ }
+]
