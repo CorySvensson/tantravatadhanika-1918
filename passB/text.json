@@ -343,5 +343,82 @@
    "verse number printed close-set '॥२१॥'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": "२२",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्रकाशकत्वाच्चैतेषां शिवात्मत्वेऽपि सुस्फुटे । वेद्याश्चान्योन्यतश्चायमवच्छेदोऽस्ति यत्नतः ॥ २२ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [
+   {
+    "marker": "पं० ६",
+    "text": "ख० पु० वेद्यादन्योन्यत इति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "printed_number": "२३",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अप्रकाशत्वमप्यस्ति तत्प्रकाशप्रकाश्यताम् । गतास्ते पशवो भान्ति शिवस्यैव स्वशक्तितः ॥ २३ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "verse number printed close-set '॥२३॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": "२४",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अवच्छेदांश एतेषां स्वप्रकाशश्च यः स्फुटः । स विचित्रस्वभावत्वाद्देहप्राणादितां गतः ॥ २४ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": "२५",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "देहादेरपि वैचित्र्याद्देवतिर्यङ्मनुष्यता । वैचित्र्यान्तरतोऽत्रापि चैत्रमैत्रादिरूपता ॥ २५ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": "२६",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यथा च पशवो भान्ति तथा केचन तां निजाम् । अप्रकाशदशां घ्नन्ति देहप्राणतदात्मताम् ॥ २६ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
