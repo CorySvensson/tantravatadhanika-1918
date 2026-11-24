@@ -1331,5 +1331,82 @@
    "last verse on scan p. 87"
   ],
   "footnotes": []
+ },
+ {
+  "n": 86,
+  "printed_number": "23",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुरुणानुग्रहधिया शिष्ये यदवलोकनम् । पौत्रिकी सा पुनश्चर्यामात्रेण प्रायणे यया ॥ २३ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 87,
+  "printed_number": "24",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "परं शिवत्वमभ्येति विनापि ज्ञानयोगतः । सा च क्रमात्क्रमं शिष्यचितेः शिवनियोजनम् २४",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "verse number '२४' printed without daṇḍas (line full to the margin)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 88,
+  "printed_number": "25",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "अतिक्रम्य तु षट्त्रिंशदन्तमध्वानमादरात् । सास्वस्थे प्राप्तमृत्यौ वा मृते दूरस्थ एव वा ॥ २५ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "'प्राप्तमृत्यौ': the conjunct after प्रा is the font's प्त ligature, which closely resembles स (same glyph as in 'गुप्ता' of the running head on this page); alternative reading 'प्रासमृत्यौ' (crop passA/crops/p088_v25_praptamrtyau_600.png)",
+   "'सास्वस्थे' printed as one unit without space"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 89,
+  "printed_number": "26",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुर्वन्तेवासितद्बन्धुमुखोत्थाच्छक्तिपाततः । स्थावरेष्वथ दीक्षा हि पशुष्वपि निरूपिता ॥ २६ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "'तद्बन्धु': the stacked conjunct may be द्ब or द्व; read द्ब (crop passA/crops/p088_v26_bandhu_600.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 90,
+  "printed_number": "27",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ते तु न ज्ञानहीनत्वात्साधका गुरवोऽपि वा । समस्तज्ञानसंभारपूर्णस्वात्मविकासतः ॥ २७ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
