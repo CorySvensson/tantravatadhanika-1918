@@ -490,5 +490,81 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": "३२",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदेवं वेद्यरूपत्वाद्बोद्धृत्वं बन्धमुक्तता । इयतः सकलस्यात्मा प्रकाशोऽभ्यधिकस्ततः ॥ ३२ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "verse number printed close-set '॥ ३२॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": "३३",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "सर्वातिरिक्तः सर्वात्मा स्वतन्त्रः सर्वशक्तिकः । सर्वपूर्णोऽनवच्छिन्नप्रकाशो भैरवः पुनः ॥ ३३ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": "३४",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यद्रूपत्वं परा मुक्तिः पुनरावृत्तिवर्जिता । अन्यास्तु धीप्राणशून्यधियो जन्मक्षयोचिताः ॥ ३४",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "closing double daṇḍa after the number not printed (line runs to the right margin): '॥३४'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": "३५",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "शून्यं धीः प्राण इत्येतत्सृज्यते क्षीयतेऽपि च । स्थैर्यमस्य परं देहापेक्षया न तु तत्त्वतः ॥ ३५ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "३६",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतः षट्त्रिंशदन्तःस्थे तत्त्वे स्वात्मत्वनिश्चयात् । वेद्यांशे मुक्तिरस्य स्यादावृत्तिः सोर्ध्वतः परम् ॥ ३६",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "closing double daṇḍa after the number not printed (line runs to the right margin): '॥३६'"
+  ],
+  "footnotes": []
  }
 ]
