@@ -927,5 +927,81 @@
    "verse number close-set '॥१९॥'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 61,
+  "printed_number": null,
+  "ahnika": 2,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां द्वितीयमाह्निकम् ॥ २ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "smaller type, two centred lines, followed by a short rule"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 62,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "heading",
+  "deva": "तृतीयमाह्निकम् ।",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "centred, followed by an ornament rule; no running head and no page number printed on this page"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 63,
+  "printed_number": "१",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "एवमाभ्यन्तरी सत्ता शिवतादात्म्यदायिनी । यथा भवेत्तथा प्रोक्तं बाह्येदानीं निगद्यते ॥ १ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 64,
+  "printed_number": "२",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "बाह्यो भेदो द्विधा दृष्टः क्रियातो रूपतस्तथा । एकस्मिन्नपि कालात्मा तत्राद्यो देशतः परम् ॥ २ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 65,
+  "printed_number": "३",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "क्रिया स्वात्मपरिस्पन्दस्ततः प्राणोऽथ तत्कृतम् । कालवैचित्र्यमित्येवं संवित्स्पन्दाधिकं नहि ॥ ३ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "नहि printed as one word"
+  ],
+  "footnotes": []
  }
 ]
