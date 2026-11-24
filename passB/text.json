@@ -691,5 +691,86 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 46,
+  "printed_number": "५",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्येवं गुरुतः श्रुत्वा वाक्यं तद्भावनाक्रमात् । भूयोभूयोऽनुसंधानात्कोऽपि याति शिवात्मताम् ॥५",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "closing double daṇḍa after the number not printed (line runs to the right margin): '॥५'",
+   "वाक्यं: dot is above य (anusvāra), crop p84_z_vakyam"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 47,
+  "printed_number": "६",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "नाहं देहात्मको नाहं कर्माधीनो न मे मलः । नान्येन प्रेरितोऽस्मीति किं त्वेतद्विपरीतकम् ॥ ६ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 48,
+  "printed_number": "७",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्थं विकल्पं संस्कृत्य स्पष्टविद्यात्मतां नयन् । कश्चिद्याति समावेशं धन्यः श्रीगुरुवाक्यतः ॥ ७ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 49,
+  "printed_number": "८",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "स्वप्रकाशं समस्तात्मतत्त्वं मात्रादिकं त्रयम् । अन्तःकृत्य स्थितं ध्यायेद्धृदयानन्दधामनि ॥ ८ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [
+   {
+    "marker": "पं० १६",
+    "text": "ख० पु० स्थितिं ध्यायेदिति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 50,
+  "printed_number": "९",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तद्द्वादशमहाशक्तिरश्मिचक्रेश्वरं विभुम् । व्योमभिर्निःसरद्बाह्ये ध्यायेत्सृष्टिं स्थितो दधत् ॥ ९ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "निःसरद्बाह्ये: the conjunct after र is read द्ब (rounded lower member); द्व possible (crop p84_z_vyomabhih)",
+   "verse number ९ faintly printed; close-set '॥९॥'"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
