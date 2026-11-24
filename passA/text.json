@@ -154,5 +154,77 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": "8",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अनवच्छिन्नरूपत्वादसंवेद्यं तदुच्यते । अवच्छेदाज्जडं वेद्यमन्याधीनप्रकाशकम् ॥ ८ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": "9",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "स्वप्रकाशैकरूपत्वाद्भावात्मत्वेन भासनात् । तथात्वेऽपि स्वतन्त्रत्वाच्छक्तिमान्स शिवः स्मृतः ॥ ९ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: 'स्मृतः॥९॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": "10",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "सर्वात्मभूतः सर्वाध्वसमुत्तीर्णः स्वतन्त्रकः । स्वशक्त्या भासितानन्तविश्वः स परमेश्वरः ॥ १० ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 14,
+  "printed_number": "11",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "स एष सत्यतो मुक्तः सर्वावच्छेदवर्जनात् । अन्ये न तत्त्वतो मुक्ता अवच्छेदांशसंभवात् ॥ ११ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": "12",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतो यावन्न सर्वस्मिन्वेद्ये वेद्यतया गतिः । तावद्वेद्यांश एकस्मिन्भवेत्स्वात्मत्वनिश्चयः ॥ १२ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
