@@ -1117,8 +1117,86 @@
   "printed_page": "7",
   "uncertain": [],
   "notes": [
-   "'स्पर्शं': repha and anusvāra both over श"
+   "'स्पर्शं': repha with a bindu inside its hook over श, i.e. repha + anusvāra (crop passA/crops/p086_v9_sparsam_600.png)"
   ],
+  "footnotes": []
+ },
+ {
+  "n": 73,
+  "printed_number": "10",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गन्धो रसो रूपमथ स्पर्शः शब्दो विशेषकः । एतेषां ग्राहकं चाक्षं पञ्चधा ज्ञानशक्तिजम् ॥ १० ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "no footnotes on scan p. 86"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 74,
+  "printed_number": "11",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "क्रियाशक्त्युत्थमन्यच्च तत्कर्मेन्द्रियपञ्चकम् । संकल्पनिश्चयौ मानस्तदन्तःकरणत्रयम् ॥ ११ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "'मानस्तद' printed as such (expected perhaps 'मानसस्तद' or 'मानं तद'); recorded as printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 75,
+  "printed_number": "12",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इयतो वेद्यजातस्य यदभिन्नं वपुः पुरा । तत्प्रधानमियद्वेद्यं जडं तद्वेदकः पुमान् ॥ १२ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'यदभिन्नं': the descending tail on द is the font's normal द, not a virāma (compare द in 'भावदर्शनं' v. 15) (crop passA/crops/p087_v12_yadbhinnam_600.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 76,
+  "printed_number": "13",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "सोऽप्रकाशप्रकाशात्मा षट्कञ्चुकपरिष्कृतः । किंचित्करोति जानाति तच्चेदं शक्तिमानिह ॥ १३ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 77,
+  "printed_number": "14",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यतोऽस्मि सोऽधुनैवैते कला विद्या सरक्तयः । कालश्च सर्वतत्त्वानां पूर्णभूमिर्निशा स्पृहा ॥ १४ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'विद्या सरक्तयः': a space is printed after 'विद्या'; the ā-stroke of विद्या is slightly detached (crops passA/crops/p087_v14.png, passA/crops/p087_v14_vidya_600.png)"
+  ],
+  "notes": [],
   "footnotes": []
  }
 ]
