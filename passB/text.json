@@ -1201,5 +1201,85 @@
    "verse number close-set '॥१६॥'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 79,
+  "printed_number": "१७",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "उपदेश्यतया सोऽपि स्यादवच्छेदभागतः । अष्टात्रिंशं परं धाम यत्रेदं विश्वकं स्फुरत् ॥ १७ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 80,
+  "printed_number": "१८",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "प्रत्येकमपि भावस्य यो भेदो ज्ञातृभेदतः । यथा घटं वेद्मि तथा मया ज्ञातं शिवेन वा ॥ १८ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [
+   {
+    "marker": "पं० १५",
+    "text": "ख० पु० मपि तत्त्वस्य य इति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 81,
+  "printed_number": "१९",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इत्येवं स्वात्मनः सर्वमन्तः पश्यन्स्वसंविदा । गलिताशेषभेदांशो भैरवीभावमश्नुते ॥ १९ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 82,
+  "printed_number": "२०",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इयद्यदुक्तं तत्कोऽपि स्वयमेवावबुध्यते । कश्चिद्गुरूपदेशेन शास्त्राद्वाथ द्वयात्त्रयात् ॥ २० ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "द्वयात्त्रयात्: the conjunct after या is printed as one त्र-ligature; read त्त्र (could be read द्वयात्रयात्)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 83,
+  "printed_number": "२१",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुरोस्त्वभ्यस्तविज्ञानो दीक्षया स विमुच्यते । दीक्षा च सामयी नाम मन्त्रतादात्म्यदायिनी ॥ २१ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "सामयी: printed with य, no ग or र visible (crop p87_z_samayi)",
+   "verse number close-set '॥२१॥'"
+  ],
+  "footnotes": []
  }
 ]
