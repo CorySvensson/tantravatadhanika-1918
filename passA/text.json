@@ -1485,5 +1485,37 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 96,
+  "printed_number": "33",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "तद्रसासारधातूत्था क्रिया मुख्यो विधिस्त्वयम् । मासि मास्यथ वर्षे वा जन्ममध्येऽथ वा पुनः ॥ ३३ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: '॥३३॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 97,
+  "printed_number": "34",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "मुख्येन विधिना वृत्तिस्तर्हि चर्या न पूरिता । अपूर्णचर्यायोगेन चर्यापायैकमुक्तिकः ॥ ३४ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "below the footnote on scan p. 88 a printer's signature mark '२' is printed (not part of the text)"
+  ],
+  "footnotes": []
  }
 ]
