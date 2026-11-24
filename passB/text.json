@@ -1125,5 +1125,81 @@
    "मानस्तदन्तः printed as such (मानस्त-)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 74,
+  "printed_number": "१२",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इयतो वेद्यजातस्य यदभिन्नं वपुः पुरा । तत्प्रधानमियद्वेद्यं जडं तद्वेदकः पुमान् ॥ १२ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 75,
+  "printed_number": "१३",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "सोऽप्रकाशप्रकाशात्मा षट्कञ्चुकपरिष्कृतः । किंचित्करोति जानाति तच्चेदं शक्तिमानिह ॥ १३ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "verse number close-set '॥१३॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 76,
+  "printed_number": "१४",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यतोऽस्मि सोऽधुनैवैते कला विद्या सरक्तयः । कालश्च सर्वतत्त्वानां पूर्णभूमिर्निशा स्पृहा ॥ १४ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "सोऽधुनैवैते: both नै and वै carry two strokes (crop p87_z_adhunaivaite)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 77,
+  "printed_number": "१५",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "अप्रकाशांशगलने प्रकाशस्य स्फुटा स्थितिः । प्रकाशदर्पणे भावदर्शनं तदभेदतः ॥ १५ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 78,
+  "printed_number": "१६",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "भावानां भासनं शुद्धः प्रकाश इति पञ्चधा । विद्यातत्त्वादा शिवान्तं तदभिन्नः परः शिवः ॥ १६ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "verse number close-set '॥१६॥'"
+  ],
+  "footnotes": []
  }
 ]
