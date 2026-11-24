@@ -296,5 +296,84 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": "18",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "पराधीनैव सत्तास्य पराधीनप्रकाशनः । परिच्छेदप्रकाशस्तत्सोऽपि तत्तुल्य एव यत् ॥ १८ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 22,
+  "printed_number": "19",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतः प्रकाशाधीना चेत्सत्तास्मिन्सार्वकालिकी । नूनं प्रकाश एवास्ति योऽवच्छेदविवर्जितः ॥ १९ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": "20",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तत्र प्रकाशे भान्त्येते स्वावच्छेदनियन्त्रिताः । भावाः प्रकाशस्वातन्त्र्याद्विचित्राकारबृंहिताः ॥ २० ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": "21",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यथा च तेऽवभासन्ते तथा तदुचिताः पुनः । तेषां प्रकाशका भान्ति सुरान्तास्तिर्यगादयः ॥ २१ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": "22",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्रकाशकत्वाच्चैतेषां शिवात्मत्वेऽपि सुस्फुटे । वेद्याश्चान्योन्यतश्चायमवच्छेदोऽस्ति यत्नतः ॥ २२ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'यत्नतः': the त्न ligature is small and blurred at the scan's resolution (crop passA/crops/p082_v22_yatnatah.png)"
+  ],
+  "notes": [
+   "footnote 'पं० ६' = sixth printed line of the page = second half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० ६",
+    "text": "ख० पु० वेद्यादन्योन्यत इति पाठः ।"
+   }
+  ]
  }
 ]
