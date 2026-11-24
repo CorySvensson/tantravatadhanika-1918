@@ -1254,15 +1254,15 @@
   "printed_number": "२०",
   "ahnika": 3,
   "kind": "verse",
-  "deva": "इयद्यदुक्तं तत्कोऽपि स्वयमेवावबुध्यते । कश्चिद्गुरूपदेशेन शास्त्राद्वाथ द्वयात्त्रयात् ॥ २० ॥",
+  "deva": "इयद्यदुक्तं तत्कोऽपि स्वयमेवावबुध्यते । कश्चिद्गुरूपदेशेन शास्त्राद्वाथ द्वयात्रयात् ॥ २० ॥",
   "scan_page": [
    87
   ],
   "printed_page": "8",
-  "uncertain": [
-   "द्वयात्त्रयात्: the conjunct after या is printed as one त्र-ligature; read त्त्र (could be read द्वयात्रयात्)"
+  "uncertain": [],
+  "notes": [
+   "द्वयात्रयात्: printed with a single त्र after या, no doubled त (crop p87_z_dvayat)"
   ],
-  "notes": [],
   "footnotes": []
  },
  {
@@ -1280,6 +1280,20 @@
    "सामयी: printed with य, no ग or र visible (crop p87_z_samayi)",
    "verse number close-set '॥२१॥'"
   ],
+  "footnotes": []
+ },
+ {
+  "n": 84,
+  "printed_number": "२२",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "चर्याक्रमेण देहान्ते सम्यक्समयपालनात् । सा च सर्वाध्वसंपूर्णमात्रसंविदभेदिता ॥ २२ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
   "footnotes": []
  }
 ]
