@@ -961,5 +961,87 @@
    "colophon in smaller type, two lines centred, followed by a short rule"
   ],
   "footnotes": []
+ },
+ {
+  "n": 63,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "heading",
+  "deva": "तृतीयमाह्निकम् ।",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "no running head or page number printed on this page (āhnika opening); printed page 7 inferred from sequence; heading followed by an ornamental rule"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 64,
+  "printed_number": "1",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "एवमाभ्यन्तरी सत्ता शिवतादात्म्यदायिनी । यथा भवेत्तथा प्रोक्तं वाह्येदानीं निगद्यते ॥ १ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [
+   "'वाह्येदानीं': first letter has no inner diagonal and looks like व, not ब; recorded as printed (crop passA/crops/p086_v1_2_bahya.png)"
+  ],
+  "notes": [
+   "sic: printed वाह्ये (expected बाह्ये)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 65,
+  "printed_number": "2",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "वाह्यो भेदो द्विधा दृष्टः क्रियातो रूपतस्तथा । एकस्मिन्नपि कालात्मा तत्राद्यो देशतः परम् ॥ २ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [
+   "'वाह्यो': first letter looks like व (crop passA/crops/p086_v1_2_bahya.png)"
+  ],
+  "notes": [
+   "sic: printed वाह्यो (expected बाह्यो)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 66,
+  "printed_number": "3",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "क्रिया स्वात्मपरिस्पन्दस्ततः प्राणोऽथ तत्कृतम् । कालवैचित्र्यमित्येवं संवित्स्पन्दाधिकं नहि ॥ ३ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "'नहि' printed as one word"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 67,
+  "printed_number": "4",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यथा संविद्घटात्मासौ चिदात्मेति तरङ्गिता । शक्तिस्तथा विचित्रोऽयं सृष्टिसंहारविभ्रमः ॥ ४ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
