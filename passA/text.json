@@ -1597,5 +1597,94 @@
    "verse number printed tight: '॥३९॥'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 103,
+  "printed_number": "40",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ततः परं पूर्वसत्तां पररूढस्तु न त्यजेत् । उल्काहस्तो यथा कश्चित्प्राप्यमादाय तां त्यजेत् ४०",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "verse number '४०' printed without daṇḍas (line full to the margin)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 104,
+  "printed_number": "41",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ज्ञानेन ज्ञेयमालोक्य तथा ज्ञानं त्यजेदिति । उक्तं श्रीकालपादादौ ज्ञाने नष्टे न तत्सदा ॥ ४१ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 105,
+  "printed_number": "42",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ज्ञप्तिसाधनमेवोक्तं न ज्ञेयं परमं पदम् ॥ ४२ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'ज्ञप्ति': the conjunct after ज्ञ is the प्त ligature, very like स (compare स of the following 'सा'); alternative reading 'ज्ञसि' (crop passA/crops/p089_v42_43_jnapti_gupta_600.png)"
+  ],
+  "notes": [
+   "this numbered verse has only ONE printed line (a half-verse); no other line stands between '॥ ४१ ॥' and '॥ ४२ ॥'",
+   "footnote marker 'पं० १६': counting printed verse lines on this page, this half-verse is line 15 and v. 43a is line 16; the variant concerns the wording of this line, so it is recorded here"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १६",
+    "text": "क० पु० न ज्ञानं परमेति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 106,
+  "printed_number": "43",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "एषाभिनवगुप्तेन रचिता तन्त्रधानिका । हृद्भूमौ यस्य रूढा स शिवकल्पमहीरुहः ॥ ४३ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'गुप्तेन': प्त ligature resembling स (crop passA/crops/p089_v42_43_jnapti_gupta_600.png)"
+  ],
+  "notes": [
+   "'तन्त्रधानिका' printed here (not 'तन्त्रवटधानिका')"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 107,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां तृतीयमाह्निकम् ॥ ३ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "colophon in smaller type, two lines centred",
+   "'गुप्ता' with the प्त ligature"
+  ],
+  "footnotes": []
  }
 ]
