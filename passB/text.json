@@ -81,5 +81,63 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": "४",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतोऽनात्मनि देहादौ गलिते स्वात्मनिश्चये । घटादिवदनात्मेति देहादिं स्थितमप्यमुम् ॥ ४ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "देहादिं printed with anusvāra on दि"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": "५",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "पश्यतः पूर्वसंस्कारक्षयाद्देहे क्षयं गते । अन्योचितस्वसंस्काराभावाद्देहः कथं भवेत् ॥ ५ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": "६",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "देहाभावेऽपि वै तस्य प्राणधीशून्यगोचरे । आत्मसंस्कारसद्भावे भवेत्तद्रूपता परम् ॥ ६ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": "७",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्राणादावपि तु ध्वस्ते स्वात्मभावे परिस्फुटम् । सर्वावच्छेदहीनं तदात्मतत्त्वं प्रकाशते ॥ ७ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
