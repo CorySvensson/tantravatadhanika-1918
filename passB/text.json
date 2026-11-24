@@ -850,5 +850,82 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": "१५",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "योगिनीहृदयानन्दव्योमभूसंप्रदायतः । अव्यक्तेतरयुग्मात्मलिङ्गतादात्म्ययोगतः ॥ १५ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": [
+   {
+    "marker": "पं० १२",
+    "text": "ख० पु० तादात्म्यनिश्चय इति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 57,
+  "printed_number": "१६",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "श्रीमदाचार्यचक्रस्थो मन्त्रवीर्यं तदुत्तमम् । अष्टोत्तरशताविष्टं मन्त्राः प्राणपथे यतः ॥ १६ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 58,
+  "printed_number": "१७",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "एवं धीप्राणसंघट्टद्वारेणान्तः समाविशन् । शाम्भवीं परमां धारामाणवेन प्रपद्यते ॥ १७ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 59,
+  "printed_number": "१८",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तदेवं त्रिविधं प्राप्य गुरोरावेशमुत्तमम् । गुरुमभ्यर्चयेद्धीमान्देहसर्वस्वदानतः ॥ १८ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 60,
+  "printed_number": "१९",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "नैनं प्रकोपयेन्नास्य वाक्यं किंचन लङ्घयेत् । अविचारितमस्याज्ञां कुर्याज्ज्ञानं स्थिरं तथा ॥ १९ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "verse number close-set '॥१९॥'"
+  ],
+  "footnotes": []
  }
 ]
