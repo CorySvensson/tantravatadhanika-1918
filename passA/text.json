@@ -1686,5 +1686,39 @@
    "'गुप्ता' with the प्त ligature"
   ],
   "footnotes": []
+ },
+ {
+  "n": 108,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "colophon",
+  "deva": "समाप्ता चेयं तन्त्रवटधानिका ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "closing line in larger type, centred, followed by a short rule; 'समाप्ता' with the प्त ligature"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 109,
+  "printed_number": null,
+  "ahnika": null,
+  "kind": "other",
+  "deva": "[?]",
+  "scan_page": [
+   90
+  ],
+  "printed_page": "11",
+  "uncertain": [
+   "scan p. 90 (printed page 11, running head of the recto type with page number ११) carries three stanzas numbered ॥ १ ॥, ॥ २ ॥, ॥ ३ ॥, each set as four lines with the even lines indented, followed by an ornament; the page image in the scan is so blurred that no word can be read with confidence (crop passA/crops/p090_closing_stanzas_illegible.png)"
+  ],
+  "notes": [
+   "placeholder only: these stanzas follow the closing line 'समाप्ता चेयं तन्त्रवटधानिका ॥' and their layout (indented even lines, own numbering from १) differs from the root text; they are probably closing verses (scribe's/editor's), not part of the work. Not transcribed: illegible in this scan. Needs a better scan or a human check."
+  ],
+  "footnotes": []
  }
 ]
