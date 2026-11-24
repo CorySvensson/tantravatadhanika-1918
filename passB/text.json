@@ -1077,5 +1077,53 @@
    "verse number close-set '॥८॥'; a wider space is printed between विना and संविन्मयं (normalised to one space)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 71,
+  "printed_number": "९",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "कठिनं द्रवमत्युष्णं स्पर्शं च सावकाशतः । पञ्च भूतानि चित्राणि तन्मात्राणि तु तद्गुणाः ॥ ९ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "स्पर्शं: repha with anusvāra on र्श; verse number close-set '॥९॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 72,
+  "printed_number": "१०",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गन्धो रसो रूपमथ स्पर्शः शब्दो विशेषकः । एतेषां ग्राहकं चाक्षं पञ्चधा ज्ञानशक्तिजम् ॥ १० ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 73,
+  "printed_number": "११",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "क्रियाशक्त्युत्थमन्यच्च तत्कर्मेन्द्रियपञ्चकम् । संकल्पनिश्चयौ मानस्तदन्तःकरणत्रयम् ॥ ११ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "running head on this page: '८ तन्त्रवटधानिका । [ ३ आ०'",
+   "कर्मेन्द्रिय: over र्मे one e-stroke plus the repha hook (crop p87_z_karmendriya); not ai",
+   "मानस्तदन्तः printed as such (मानस्त-)"
+  ],
+  "footnotes": []
  }
 ]
