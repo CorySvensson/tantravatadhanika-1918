@@ -1453,5 +1453,121 @@
    "तद्वदभेदेन: द before भे read as plain द (see note to unit 85 on this type's द)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 95,
+  "printed_number": "३३",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "तद्रसासारधातूत्था क्रिया मुख्यो विधिस्त्वयम् । मासि मास्यथ वर्षे वा जन्ममध्येऽथ वा पुनः ॥ ३३ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "verse number close-set '॥३३॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 96,
+  "printed_number": "३४",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "मुख्येन विधिना वृत्तिस्तर्हि चर्या न पूरिता । अपूर्णचर्यायोगेन चर्यापायैकमुक्तिकः ॥ ३४ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "वृत्तिस्तर्हि: the i-sign curl carries the repha; a dot inside it may be an anusvāra (तर्हिं), crop p88_z_v34"
+  ],
+  "notes": [
+   "below the footnote a printer's signature '२' is printed at the foot of the page (not transcribed as text)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 97,
+  "printed_number": "३५",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "मुक्तो विघ्नं व्रजेत्तस्मात्सर्वथा पूरयेद्विधिम् । कश्चिदीशेच्छया सम्यगनाश्वस्तोऽपि चेतसा ॥ ३५ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "running head on this page: '१० तन्त्रवटधानिका । [ ३ आ०'",
+   "verse number close-set '॥३५॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 98,
+  "printed_number": "३६",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "निन्दन्नेव भजंश्चर्यां स तिरोहित उच्यते । निन्द्यमाने महामन्त्रविद्याचर्यादिकोपजम् ॥ ३६ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 99,
+  "printed_number": "३७",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "पाप्मैषां पातयेद्घोरे यातनाधाम्नि सर्वथा । कस्यापि तु तिरोभूतवृत्तेरपि पुनर्निजम् ॥ ३७ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "पातयेद्घोरे: lower member read घ (crop p89_z_ghore); ध (पातयेद्धोरे) less likely"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 100,
+  "printed_number": "३८",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "हृदयं सम्यगाश्वासादविघ्नं शिवतां व्रजेत् । एवं धीप्राणसंवन्धादान्तराद्बाह्यतोऽपि च ॥ ३८ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "संवन्धाद्: व vs ब; at this resolution the inner diagonal of ब may have failed to print (expected संबन्धाद्)",
+   "-द्बाह्यतो: lower member read ब; द्व possible (crop p89_z_bahyato)"
+  ],
+  "notes": [
+   "संवन्धा-: printed with व (no inner stroke of ब), crop p89_z_sambandha"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 101,
+  "printed_number": "३९",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "चर्यया यः समावेशः स इहाणव उच्यते । तस्मिन्रूढः समभ्येति शाक्तमस्माच्च शांभवम् ॥ ३९ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "verse number close-set '॥३९॥'"
+  ],
+  "footnotes": []
  }
 ]
