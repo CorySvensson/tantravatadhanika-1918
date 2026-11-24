@@ -1279,5 +1279,57 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 83,
+  "printed_number": "20",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इयद्यदुक्तं तत्कोऽपि स्वयमेवाववुध्यते । कश्चिद्गुरूपदेशेन शास्त्राद्वाथ द्वयात्रयात् ॥ २० ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'स्वयमेवाववुध्यते': the letter before ु shows no clear inner diagonal and is recorded as व; it may be a worn ब (crop passA/crops/p087_v20_avabudhyate_600.png)",
+   "'द्वयात्रयात्': a single त्र is printed (crop passA/crops/p087_v20_avabudhyate_600.png)"
+  ],
+  "notes": [
+   "sic: printed वाववुध्यते (expected वावबुध्यते)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 84,
+  "printed_number": "21",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुरोस्त्वभ्यस्तविज्ञानो दीक्षया स विमुच्यते । दीक्षा च सामयी नाम मन्त्रतादात्म्यदायिनी ॥ २१ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: '॥२१॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 85,
+  "printed_number": "22",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "चर्याक्रमेण देहान्ते सम्यक्समयपालनात् । सा च सर्वाध्वसंपूर्णमात्रसंविदभेदिता ॥ २२ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "'सम्यक्समय': क् with virāma printed",
+   "last verse on scan p. 87"
+  ],
+  "footnotes": []
  }
 ]
