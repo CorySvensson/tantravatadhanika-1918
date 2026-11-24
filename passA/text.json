@@ -1408,5 +1408,82 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 91,
+  "printed_number": "28",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "वाञ्छन्साधकतां नेयो निष्कामस्तु गुरूत्तमः । सर्वसंपूर्णकृत्यस्य स्वात्मार्थेऽनभिलाषिणः ॥ २८ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 92,
+  "printed_number": "29",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "पारिशेष्यात्परार्थैव ह्यनपाया क्रियेशवत् । नित्यं नैमित्तिकं चैव गुरुः समयिपुत्रके ॥ २९ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 93,
+  "printed_number": "30",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "द्वयेऽप्युपदिशेदाद्यः स्वयं नित्यमुपाचरेत् । नैमित्तिकं गुरुः कुर्यात्तच्च पर्वदिनार्चनम् ॥ ३० ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 94,
+  "printed_number": "31",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यत्र सिद्धाश्च खेचर्यः संकेतं चक्रिरे पुरा । पवित्रकविधिश्चान्यो यः समग्रं प्रपूरयेत् ॥ ३१ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "footnote 'पं० १७' = 17th verse line of the page = first half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १७",
+    "text": "क० पु० सिद्धाश्च ये चार्या इति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 95,
+  "printed_number": "32",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "नैमित्तिकं मुख्यकल्पं सर्वथा समुपाचरेत् । शक्तितद्वदभेदेन स्वानन्दात्मकवस्तुनि ॥ ३२ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
