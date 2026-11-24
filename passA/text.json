@@ -1198,5 +1198,86 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 78,
+  "printed_number": "15",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "अप्रकाशांशगलने प्रकाशस्य स्फुटा स्थितिः । प्रकाशदर्पणे भावदर्शनं तदभेदतः ॥ १५ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "'तदभेदतः': द with the font's normal descending tail, not a virāma (crop passA/crops/p087_v15_tadbhedatah_600.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 79,
+  "printed_number": "16",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "भावानां भासनं शुद्धः प्रकाश इति पञ्चधा । विद्यातत्त्वादा शिवान्तं तदभिन्नः परः शिवः ॥ १६ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: 'शिवः॥१६॥' (crop passA/crops/p087_v16.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 80,
+  "printed_number": "17",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "उपदेश्यतया सोऽपि स्यादवच्छेदभागतः । अष्टात्रिंशं परं धाम यत्रेदं विश्वकं स्फुरत् ॥ १७ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 81,
+  "printed_number": "18",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "प्रत्येकमपि भावस्य यो भेदो ज्ञातृभेदतः । यथा घटं वेद्मि तथा मया ज्ञातं शिवेन वा ॥ १८ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "footnote 'पं० १५' = 15th verse line of the page = first half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १५",
+    "text": "ख० पु० मपि तत्त्वस्य य इति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 82,
+  "printed_number": "19",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "इत्येवं स्वात्मनः सर्वमन्तः पश्यन्स्वसंविदा । गलिताशेषभेदांशो भैरवीभावमश्नुते ॥ १९ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
