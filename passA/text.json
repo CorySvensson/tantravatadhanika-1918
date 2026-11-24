@@ -663,5 +663,67 @@
     "text": "'उपायैर्न शिवो भाति' इत्यादि पद्यद्वयं तन्त्रालोके ( २ आ० २ पद्यटीकायां ) यदुक्तमितीयता ग्रन्थकृन्नामानुद्दिश्य यत्प्रमाणरूपेणोप-न्यस्तमतोऽनुमीयते एतद्ग्रन्थकृदभिनवगुप्तः प्रसिद्धाभिनवगुप्ताचार्याद्वि-भिन्नो राजानकजयरथाचार्यात्पौर्वकालिकश्च संभवतीति ।"
    }
   ]
+ },
+ {
+  "n": 44,
+  "printed_number": "2",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्याकर्ण्य गुरोर्वाक्यं सकृत्केचन निश्चिताः । विना भूयोऽनुसंधानं भान्ति संविन्मयाः स्थिताः २",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "verse number '२' printed at the right edge of the scanned image with no daṇḍas visible (cut by the scan edge or not printed)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 45,
+  "printed_number": "3",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "यथादर्शे घटादीनां स्थितिर्मिश्रेतरात्मिका । चिदात्मनि तथामीषां भावानां चित्ररूपिणी ॥ ३ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "'यथादर्शे' and 'स्थितिर्मिश्रेतरात्मिका': the repha heads sit close to the e-sign / i-sign and could be mistaken for anusvāra; read as repha only (crop passA/crops/p084_v3.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 46,
+  "printed_number": "4",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "आदर्शस्तु जडत्वान्न स्वतन्त्रो भासते यथा । अहंप्रकाशरूपत्वात्स्वतन्त्रो भासते तथा ॥ ४ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 47,
+  "printed_number": "5",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्येवं गुरुतः श्रुत्वा वाक्यं तद्भावनाक्रमात् । भूयोभूयोऽनुसंधानात्कोऽपि याति शिवात्मताम् ॥ ५",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "verse number printed '॥५' at the right edge of the scanned image; no closing ॥ visible"
+  ],
+  "footnotes": []
  }
 ]
