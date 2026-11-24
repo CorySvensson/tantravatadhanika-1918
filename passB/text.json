@@ -1003,5 +1003,79 @@
    "नहि printed as one word"
   ],
   "footnotes": []
+ },
+ {
+  "n": 66,
+  "printed_number": "४",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यथा संविद्घटात्मासौ चिदात्मेति तरङ्गिता । शक्तिस्तथा विचित्रोऽयं सृष्टिसंहारविभ्रमः ॥ ४ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [
+   "संविद्घटात्मासौ: the lower member of the conjunct after वि shows two bowls like घ (crop p86_z_samviddhata); compare द्ध in धीमान् p. 85 (crop p85_z_dhimaan), which has one bowl and a tail; alternative reading संविद्धटात्मासौ"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 67,
+  "printed_number": "५",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "स्वप्नसंकल्पमायांशक्रियावैचित्र्यचित्रितः । विचित्रः काल एकोऽयं संसारस्पन्द ईदृशः ॥ ५ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 68,
+  "printed_number": "६",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "प्राकृतं पार्थिवं वैश्वं शाक्तं चाण्डचतुष्टयम् । विचित्रदेशभुवनतत्त्वात्मकमिदं स्फुरत् ॥ ६ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 69,
+  "printed_number": "७",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ममैवान्तरतः सर्वदेशकालात्मिकां भिदाम् । अन्तःकृत्याहमेवैक इति ज्ञानाद्विमुक्तता ॥ ७ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 70,
+  "printed_number": "८",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यावद्विचित्रं बाह्यं हि तन्न षट्त्रिंशतः परम् । मानसं वेत्ति विश्रान्त्या विना संविन्मयं यतः ॥ ८ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "verse number close-set '॥८॥'; a wider space is printed between विना and संविन्मयं (normalised to one space)"
+  ],
+  "footnotes": []
  }
 ]
