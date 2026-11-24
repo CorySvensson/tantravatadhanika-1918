@@ -1517,5 +1517,85 @@
    "below the footnote on scan p. 88 a printer's signature mark '२' is printed (not part of the text)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 98,
+  "printed_number": "35",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "मुक्तो विघ्नं व्रजेत्तस्मात्सर्वथा पूरयेद्विधिम् । कश्चिदीशेच्छया सम्यगनाश्वस्तोऽपि चेतसा ॥ ३५ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "verse number printed tight: '॥३५॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 99,
+  "printed_number": "36",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "निन्दन्नेव भजंश्चर्यां स तिरोहित उच्यते । निन्द्यमाने महामन्त्रविद्याचर्यादिकोपजम् ॥ ३६ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 100,
+  "printed_number": "37",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "पाप्मैषां पातयेद्घोरे यातनाधाम्नि सर्वथा । कस्यापि तु तिरोभूतवृत्तेरपि पुनर्निजम् ॥ ३७ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 101,
+  "printed_number": "38",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "हृदयं सम्यगाश्वासादविघ्नं शिवतां व्रजेत् । एवं धीप्राणसंवन्धादान्तराद्वाह्यतोऽपि च ॥ ३८ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'संवन्धा' and 'द्वाह्यतो': the letters read as व show no inner diagonal; may be worn ब (crop passA/crops/p089_v38_sambandha_600.png)"
+  ],
+  "notes": [
+   "sic: printed संवन्धा (expected संबन्धा) and राद्वाह्यतो (expected राद्बाह्यतो)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 102,
+  "printed_number": "39",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "चर्यया यः समावेशः स इहाणव उच्यते । तस्मिन्रूढः समभ्येति शाक्तमस्माच्च शांभवम् ॥ ३९ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "'तस्मिन्रूढः': न् + रू ligature (crop passA/crops/p089_v39_tasminrudhah_600.png)"
+  ],
+  "notes": [
+   "verse number printed tight: '॥३९॥'"
+  ],
+  "footnotes": []
  }
 ]
