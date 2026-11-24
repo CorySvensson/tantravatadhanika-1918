@@ -1295,5 +1295,84 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 85,
+  "printed_number": "२३",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुरुणानुग्रहधिया शिष्ये यदवलोकनम् । पौत्रिकी सा पुनश्चर्यामात्रेण प्रायणे यया ॥ २३ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "running head on this page: 'श्रीमदभिनवगुप्ताख्याचार्यविशेषविरचिता । ९' (the प्त of गुप्त printed in the स-like ligature)",
+   "in this type the plain द is drawn with a slanting tail below that resembles a virāma (compare भेदो, crop p87_z_bhedo_plain); द followed by a consonant without a ligature is therefore read as द + vowel अ (e.g. यदवलोकनम्), not as द्"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 86,
+  "printed_number": "२४",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "परं शिवत्वमभ्येति विनापि ज्ञानयोगतः । सा च क्रमात्क्रमं शिष्यचितेः शिवनियोजनम् २४",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "verse number printed bare at the right margin without daṇḍas: 'शिवनियोजनम् २४'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 87,
+  "printed_number": "२५",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "अतिक्रम्य तु षट्त्रिंशदन्तमध्वानमादरात् । सास्वस्थे प्राप्तमृत्यौ वा मृते दूरस्थ एव वा ॥ २५ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "प्राप्त: the प्त ligature resembles स (crop p88_z_prapta); read प्त as in गुप्त of the running head"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 88,
+  "printed_number": "२६",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "गुर्वन्तेवासितद्बन्धुमुखोत्थाच्छक्तिपाततः । स्थावरेष्वथ दीक्षा हि पशुष्वपि निरूपिता ॥ २६ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "तद्बन्धु: lower member of the conjunct read ब; द्व (तद्वन्धु) possible at this resolution"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 89,
+  "printed_number": "२७",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ते तु न ज्ञानहीनत्वात्साधका गुरवोऽपि वा । समस्तज्ञानसंभारपूर्णस्वात्मविकासतः ॥ २७ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
