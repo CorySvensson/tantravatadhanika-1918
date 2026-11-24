@@ -1,0 +1,86 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "other",
+  "deva": "श्रीसंविद्वपुषे शंकराय नमः",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "invocation line above the title; printed page number not shown on this page (first page of text)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "heading",
+  "deva": "अथ तन्त्रवटधानिका । श्रीमदभिनवगुप्ताख्याचार्यविशेषविरचिता ।",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "title block: 'अथ' on its own line, title in large type, then an ornamental rule, then the author line"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "heading",
+  "deva": "प्रथममाह्निकम् ।",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "1",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "प्रणम्य गुरुमीशानं सत्तन्त्रवटधानिका । मयाभिनवगुप्तेन स्वशक्त्युद्दीप्तये कृता ॥ १ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [
+   "प्त in 'गुप्तेन' and 'दीप्तये' is the font's प्त ligature, which resembles स; compared with plain स in 'सत्तन्त्र' on the same line (crop passA/crops/p080_v1_gupta_vs_sa.png); read as प्त",
+   "footnote: in 'सूक्ष्मामिनवेति' the letter after 'सूक्ष्मा' looks like मि but could be भि (crop passA/crops/p080_fn1.png)"
+  ],
+  "notes": [
+   "footnote 'पं० २' refers to the second printed line of the page, i.e. the second half of this verse"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० २",
+    "text": "ख० पु० सूक्ष्मामिनवेति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "printed_number": "2",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अज्ञानं बन्धने हेतुर्बन्धनं हि पुनर्भवः । पुनर्भवश्च देहादौ वेद्ये स्वात्मत्वनिश्चयात् ॥ २ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ }
+]
