@@ -1043,5 +1043,82 @@
   "uncertain": [],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 68,
+  "printed_number": "5",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "स्वप्नसंकल्पमायांशक्रियावैचित्र्यचित्रितः । विचित्रः काल एकोऽयं संसारस्पन्द ईदृशः ॥ ५ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 69,
+  "printed_number": "6",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "प्राकृतं पार्थिवं वैश्वं शाक्तं चाण्डचतुष्टयम् । विचित्रदेशभुवनतत्त्वात्मकमिदं स्फुरत् ॥ ६ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "'शाक्तं' printed with anusvāra (crop passA/crops/p086_v6_sakta.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 70,
+  "printed_number": "7",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ममैवान्तरतः सर्वदेशकालात्मिकां भिदाम् । अन्तःकृत्याहमेवैक इति ज्ञानाद्विमुक्तता ॥ ७ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 71,
+  "printed_number": "8",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "यावद्विचित्रं वाह्यं हि तन्न षट्त्रिंशतः परम् । मानसं वेत्ति विश्रान्त्या विना संविन्मयं यतः ॥ ८ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "sic: printed वाह्यं (expected बाह्यं); first letter looks like व as in vv. 1-2 of this āhnika",
+   "a wider space is printed between 'विना' and 'संविन्मयं'; number printed tight '॥८॥' (crop passA/crops/p086_v8.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 72,
+  "printed_number": "9",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "कठिनं द्रवमत्युष्णं स्पर्शं च सावकाशतः । पञ्च भूतानि चित्राणि तन्मात्राणि तु तद्गुणाः ॥ ९ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "'स्पर्शं': repha and anusvāra both over श"
+  ],
+  "footnotes": []
  }
 ]
