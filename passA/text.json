@@ -525,5 +525,88 @@
    "a slight type gap between 'बोद्धृ' and 'त्वं'; treated as one word (crop passA/crops/p083_v32.png)"
   ],
   "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": "33",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "सर्वातिरिक्तः सर्वात्मा स्वतन्त्रः सर्वशक्तिकः । सर्वपूर्णोऽनवच्छिन्नप्रकाशो भैरवः पुनः ॥ ३३ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": "34",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यद्रूपत्वं परा मुक्तिः पुनरावृत्तिवर्जिता । अन्यास्तु धीप्राणशून्यधियो जन्मक्षयोचिताः ॥ ३४",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "verse number printed '॥३४' at the right edge of the scanned image; no closing ॥ is visible there (cut by the scan edge or not printed)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "35",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "शून्यं धीः प्राण इत्येतत्सृज्यते क्षीयतेऽपि च । स्थैर्यमस्य परं देहापेक्षया न तु तत्त्वतः ॥ ३५ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": "36",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अतः षट्त्रिंशदन्तःस्थे तत्त्वे स्वात्मत्वनिश्चयात् । वेद्यांशे मुक्तिरस्य स्यादावृत्तिः सोर्ध्वतः परम् ॥ ३६",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "verse number printed '॥३६' at the right edge of the scanned image; no closing ॥ visible (cut by the scan edge or not printed)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": "37",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यदा समस्तवेद्यांशसमुत्तीर्णं परं महः । भाति मुक्तस्तदैवासौ भैरवः परमः स्मृतः ॥ ३७ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [
+   "footnote: abbreviation circle after 'पु' not visible (crop passA/crops/p083_fn1.png); digit १ of the marker printed in a variant form"
+  ],
+  "notes": [
+   "'समुत्तीर्णं': repha with bindu inside its hook (crop passA/crops/p083_v37.png)"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १२",
+    "text": "ख० पु भैरवः परमेश्वर इति पाठः ।"
+   }
+  ]
  }
 ]
