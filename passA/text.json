@@ -449,5 +449,81 @@
   ],
   "notes": [],
   "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": "28",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदेवं भेदभोक्तृत्वं सृष्टिस्तत्स्थिरता स्थितिः । अंशेन न्यक्क्रिया तस्य संहारोऽनुग्रहः पुनः ॥ २८ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": "29",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अप्रकाशदशाध्वंसस्तदुपायैकलग्नता । हृदयान्निन्दनं तस्य तत्सेवा तत्तिरोहितिः ॥ २९ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'हृदयान्निन्दनं': the न्नि cluster is cramped (crop passA/crops/p082_v29.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": "30",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "एवंविधं पञ्चकृत्यं भासयन्परमेश्वरः । यदाभाति तदेवास्य चित्त्वमैश्वर्यमुच्यते ॥ ३० ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": "31",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तथाविधप्रकाशांशध्वंसः कस्याप्युपायतः । विनैव कस्य चिच्चित्रैरुपायैः संस्क्रियादिभिः ॥ ३१ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "'कस्य चिच्चित्रैः' printed as two words with a space after 'कस्य'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": "32",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "तदेवं वेद्यरूपत्वाद्बोद्धृत्वं बन्धमुक्तता । इयतः सकलस्यात्मा प्रकाशोऽभ्यधिकस्ततः ॥ ३२ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "a slight type gap between 'बोद्धृ' and 'त्वं'; treated as one word (crop passA/crops/p083_v32.png)"
+  ],
+  "footnotes": []
  }
 ]
