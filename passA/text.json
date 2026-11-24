@@ -608,5 +608,60 @@
     "text": "ख० पु भैरवः परमेश्वर इति पाठः ।"
    }
   ]
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां प्रथममाह्निकम् ॥ १ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "colophon in smaller type, two lines centred"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "ahnika": 2,
+  "kind": "heading",
+  "deva": "द्वितीयमाह्निकम् ।",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "no running head or page number is printed on this page (āhnika opening); printed page 5 inferred from the sequence 4 (scan 83) and 6 (scan 85)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": "1",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "उपायैर्न शिवो भाति भान्ति ते तत्प्रसादतः । स एवाहं स्वप्रकाशो भासे विश्वस्वरूपकः ॥ १ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "footnote १: 'आचार्याद्वि-' read as द्वि; the conjunct is small (crop passA/crops/p084_fn1_line3.png)"
+  ],
+  "notes": [
+   "a small superscript footnote numeral १ stands above the initial उ (it is the reference for footnote १, not an anusvāra) (crop passA/crops/p084_v1_upayair.png)"
+  ],
+  "footnotes": [
+   {
+    "marker": "१",
+    "text": "'उपायैर्न शिवो भाति' इत्यादि पद्यद्वयं तन्त्रालोके ( २ आ० २ पद्यटीकायां ) यदुक्तमितीयता ग्रन्थकृन्नामानुद्दिश्य यत्प्रमाणरूपेणोप-न्यस्तमतोऽनुमीयते एतद्ग्रन्थकृदभिनवगुप्तः प्रसिद्धाभिनवगुप्ताचार्याद्वि-भिन्नो राजानकजयरथाचार्यात्पौर्वकालिकश्च संभवतीति ।"
+   }
+  ]
  }
 ]
