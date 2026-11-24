@@ -761,7 +761,7 @@
   "printed_number": "९",
   "ahnika": 2,
   "kind": "verse",
-  "deva": "तद्द्वादशमहाशक्तिरश्मिचक्रेश्वरं विभुम् । व्योमभिर्निःसरद्बाह्ये ध्यायेत्सृष्टिं स्थितो दधत् ॥ ९ ॥",
+  "deva": "तद्वादशमहाशक्तिरश्मिचक्रेश्वरं विभुम् । व्योमभिर्निःसरद्बाह्ये ध्यायेत्सृष्टिं स्थितो दधत् ॥ ९ ॥",
   "scan_page": [
    84
   ],
@@ -770,6 +770,84 @@
    "निःसरद्बाह्ये: the conjunct after र is read द्ब (rounded lower member); द्व possible (crop p84_z_vyomabhih)",
    "verse number ९ faintly printed; close-set '॥९॥'"
   ],
+  "notes": [
+   "तद्वादश: printed with a single conjunct द्व after त (no doubled द), crop p84_z_taddvadasa"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 51,
+  "printed_number": "१०",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "पश्चाद्ग्रस्तसबाह्यान्तर्भावमज्ञानमात्मनि । विश्राम्येत्पुनरप्येवं ध्यानाभ्यासात्प्रथात्मनः ॥ १० ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "सबाह्य: ब with inner diagonal, crop p85_z_l1; verse number close-set '॥१०॥'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": "११",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "प्राणो बोधमयः पूर्वं तत उल्लसति स्फुटम् । मेयं पूरयते तेन स क्रमैक्यं प्रपद्यते ॥ ११ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "पूर्वं: repha with anusvāra on र्व"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": "१२",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तदेव संजिहीर्षेत संहृत्यापूर्णतां नयेत् । एतावदनुसंधत्ते सप्त विश्रान्तयस्त्विमाः ॥ १२ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": "१३",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "उन्मिषत्तोन्मिषितता संघजैरेकविंशतिः । आनन्द उद्भवः कम्पो निद्रा................. ॥ १३ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "after निद्रा the second half-line is left as a printed row of raised dots (lacuna marked by the editor), about 17 dots in four groups (crop p85_z_dots); rendered here as 17 periods"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": "१४",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तत्रोत्तरोत्तरावेशभेदात्पञ्चोत्तरं च यत् । तत्रापि त्रितयं मुख्यं सृष्टिसंहारबीजकम् ॥ १४ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
   "notes": [],
   "footnotes": []
  }
