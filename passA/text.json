@@ -792,5 +792,81 @@
    "verse number printed tight: 'दधत्॥९॥'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": "10",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "पश्चाद्ग्रस्तसबाह्यान्तर्भावमज्ञानमात्मनि । विश्राम्येत्पुनरप्येवं ध्यानाभ्यासात्प्रथात्मनः ॥ १० ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": "11",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "प्राणो बोधमयः पूर्वं तत उल्लसति स्फुटम् । मेयं पूरयते तेन स क्रमैक्यं प्रपद्यते ॥ ११ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [
+   "'पूर्वं': repha and anusvāra above व are faint; at 600 dpi both a dot and a repha hook are visible (crop passA/crops/p085_v11_purve_600.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": "12",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तदेव संजिहीर्षैत संहृत्यापूर्णतां नयेत् । एतावदनुसंधत्ते सप्त विश्रान्तयस्त्विमाः ॥ १२ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [
+   "'संजिहीर्षैत': read as repha + ai-sign over ष; could be repha + e-sign (crop passA/crops/p085_v12.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": "13",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "उन्मिषत्तोन्मिषितता संघजैरेकविंशतिः । आनन्द उद्भवः कम्पो निद्रा................. ॥ १३ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "printed lacuna: a dotted leader of 17 dots (in groups) after 'निद्रा', transcribed as 17 full stops (crop passA/crops/p085_v13_lacuna.png)"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": "14",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "तत्रोत्तरोत्तरावेशभेदात्पश्चोत्तरं च यत् । तत्रापि त्रितयं मुख्यं सृष्टिसंहारबीजकम् ॥ १४ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
