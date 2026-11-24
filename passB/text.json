@@ -1569,5 +1569,91 @@
    "verse number close-set '॥३९॥'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 102,
+  "printed_number": "४०",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ततः परं पूर्वसत्तां पररूढस्तु न त्यजेत् । उल्काहस्तो यथा कश्चित्प्राप्यमादाय तां त्यजेत् ४०",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "verse number printed bare at the right margin without daṇḍas: 'त्यजेत् ४०'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 103,
+  "printed_number": "४१",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ज्ञानेन ज्ञेयमालोक्य तथा ज्ञानं त्यजेदिति । उक्तं श्रीकालपादादौ ज्ञाने नष्टे न तत्सदा ॥ ४१ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 104,
+  "printed_number": "४२",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "ज्ञप्तिसाधनमेवोक्तं न ज्ञेयं परमं पदम् ॥ ४२ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "a single printed line carries verse number ४२ (one half-verse only)",
+   "ज्ञप्ति: प्त printed in the स-like ligature",
+   "footnote line count: the reading matches this line (counted from the first text line it is line 15; the printed 'पं० १६' may count differently); attached here by content of the lemma"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १६",
+    "text": "क० पु० न ज्ञानं परमेति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 105,
+  "printed_number": "४३",
+  "ahnika": 3,
+  "kind": "verse",
+  "deva": "एषाभिनवगुप्तेन रचिता तन्त्रधानिका । हृद्भूमौ यस्य रूढा स शिवकल्पमहीरुहः ॥ ४३ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "तन्त्रधानिका printed without वट in this verse (title elsewhere तन्त्रवटधानिका); recorded as printed",
+   "गुप्तेन: प्त in the स-like ligature"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 106,
+  "printed_number": null,
+  "ahnika": 3,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां तृतीयमाह्निकम् ॥ ३ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "smaller type, two centred lines"
+  ],
+  "footnotes": []
  }
 ]
