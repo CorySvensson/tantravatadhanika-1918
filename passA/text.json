@@ -375,5 +375,79 @@
     "text": "ख० पु० वेद्यादन्योन्यत इति पाठः ।"
    }
   ]
+ },
+ {
+  "n": 26,
+  "printed_number": "23",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अप्रकाशत्वमप्यस्ति तत्प्रकाशप्रकाश्यताम् । गतास्ते पशवो भान्ति शिवस्यैव स्वशक्तितः ॥ २३ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": "24",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "अवच्छेदांश एतेषां स्वप्रकाशश्च यः स्फुटः । स विचित्रस्वभावत्वाद्देहप्राणादितां गतः ॥ २४ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": "25",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "देहादेरपि वैचित्र्याद्देवतिर्यङ्मनुष्यता । वैचित्र्यान्तरतोऽत्रापि चैत्रमैत्रादिरूपता ॥ २५ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": "26",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यथा च पशवो भान्ति तथा केचन तां निजाम् । अप्रकाशदशां घ्नन्ति देहप्राणतदात्मताम् ॥ २६ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'घ्नन्ति': conjunct घ्न read from its ligature shape (crop passA/crops/p082_v26_27.png)"
+  ],
+  "notes": [],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": "27",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "ते प्रबुद्धाश्च पतयो जीवन्मुक्ता महर्षयः । तेषां तत्तारतम्येन गुरुशिष्यादिता स्थिता ॥ २७ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "'प्रबुद्धाश्च': ब vs व judged by the inner notch, matching ब of 'बन्धने' on scan p. 80 (crop passA/crops/p082_v27_prabuddha.png)"
+  ],
+  "notes": [],
+  "footnotes": []
  }
 ]
