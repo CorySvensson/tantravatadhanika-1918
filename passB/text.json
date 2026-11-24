@@ -566,5 +566,130 @@
    "closing double daṇḍa after the number not printed (line runs to the right margin): '॥३६'"
   ],
   "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": "३७",
+  "ahnika": 1,
+  "kind": "verse",
+  "deva": "यदा समस्तवेद्यांशसमुत्तीर्णं परं महः । भाति मुक्तस्तदैवासौ भैरवः परमः स्मृतः ॥ ३७ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "समुत्तीर्णं: dot printed inside the repha curl (repha with anusvāra), crop p83_z_samuttirna",
+   "footnote: no abbreviation mark printed after पु"
+  ],
+  "footnotes": [
+   {
+    "marker": "पं० १२",
+    "text": "ख० पु भैरवः परमेश्वर इति पाठः ।"
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "ahnika": 1,
+  "kind": "colophon",
+  "deva": "इति श्रीमदभिनवगुप्ताचार्यविशेषविरचितायां तन्त्रवटधानिकायां प्रथममाह्निकम् ॥ १ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "smaller type, two centred lines; rest of the page blank above a short rule and the footnote"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "ahnika": 2,
+  "kind": "heading",
+  "deva": "द्वितीयमाह्निकम् ।",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "centred, followed by an ornament rule; no running head on this page; page number not printed"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": "१",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "उपायैर्न शिवो भाति भान्ति ते तत्प्रसादतः । स एवाहं स्वप्रकाशो भासे विश्वस्वरूपकः ॥ १ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [
+   "footnote १: यत्प्रमाण-, the त् before प्र is damaged in the print (looks like 'य' + broken stroke); read यत्प्रमाण",
+   "footnote १: इत्यादि and प्रसिद्धाभिनव-: stray dots under दि and द्धा are print specks, not recorded"
+  ],
+  "notes": [
+   "small raised footnote marker '१' printed above the initial उ (not part of the text)",
+   "footnote १: line-break hyphens after -णोप and -द्भि joined"
+  ],
+  "footnotes": [
+   {
+    "marker": "१",
+    "text": "‘उपायैर्न शिवो भाति’ इत्यादि पद्यद्वयं तन्त्रालोके ( २ आ० २ पद्यटीकायां ) यदुक्तमितीयता ग्रन्थकृन्नामानुद्दिश्य यत्प्रमाणरूपेणोपन्यस्तमतोऽनुमीयते एतद्ग्रन्थकृदभिनवगुप्तः प्रसिद्धाभिनवगुप्ताचार्याद्भिन्नो राजानकजयरथाचार्यात्पौर्वकालिकश्च संभवतीति ।"
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "printed_number": "२",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "इत्याकर्ण्य गुरोर्वाक्यं सकृत्केचन निश्चिताः । विना भूयोऽनुसंधानं भान्ति संविन्मयाः स्थिताः २",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "verse number printed bare at right margin without daṇḍas: 'स्थिताः २'"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 44,
+  "printed_number": "३",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "यथादर्शे घटादीनां स्थितिर्मिश्रेतरात्मिका । चिदात्मनि तथामीषां भावानां चित्ररूपिणी ॥ ३ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "यथादर्शे: the e-sign on र्शे carries the repha (crop p84_z_adarshe); मिश्रे likewise e-sign + repha of र्मि on the preceding letter"
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 45,
+  "printed_number": "४",
+  "ahnika": 2,
+  "kind": "verse",
+  "deva": "आदर्शस्तु जडत्वान्न स्वतन्त्रो भासते यथा । अहंप्रकाशरूपत्वात्स्वतन्त्रो भासते तथा ॥ ४ ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [],
+  "footnotes": []
  }
 ]
