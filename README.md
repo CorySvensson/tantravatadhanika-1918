@@ -9,7 +9,7 @@
 ## What this is
 A letter-by-letter transcription of the Tantravaṭadhānikā of Abhinavagupta, as printed in Kashmir Series of Texts and Studies XXIV (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title page spells the name Mukund Rām Shāstrī). The print is in the public domain.
 
-It records what is printed: misprints are kept and marked *sic* with the expected form; the editor's nine footnotes (manuscript readings and one note on the author's identity) are kept in `established/text.json`. It is not a translation and not a critical edition (a critical edition by Francesco Sferra, 2001, exists; its readings are not used here).
+It records what is printed: misprints are kept and marked *sic* with the expected form; the editor's nine footnotes (readings of manuscripts he calls क० पु० and ख० पु०, "the Ka and Kha manuscripts", and one note on the author's identity) are kept in `established/text.json`. It is not a translation and not a critical edition (a critical edition exists: Francesco Sferra, "La Tantravaṭadhānikā di Abhinavagupta", in R. Torella (ed.), *Le Parole e i Marmi: studi in onore di Raniero Gnoli*, Serie Orientale Roma XCII, Rome 2001; its readings are not used here).
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`).
 
