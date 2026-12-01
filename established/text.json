@@ -706,6 +706,9 @@
     "text": "‘उपायैर्न शिवो भाति’ इत्यादि पद्यद्वयं तन्त्रालोके ( २ आ० २ पद्यटीकायां ) यदुक्तमितीयता ग्रन्थकृन्नामानुद्दिश्य यत्प्रमाणरूपेणोपन्यस्तमतोऽनुमीयते एतद्ग्रन्थकृदभिनवगुप्तः प्रसिद्धाभिनवगुप्ताचार्याद्विभिन्नो राजानकजयरथाचार्यात्पौर्वकालिकश्च संभवतीति ।"
    }
   ],
+  "settled": [
+   "f001"
+  ],
   "source_unit_A": 43
  },
  {
@@ -844,6 +847,9 @@
    "established d001: B -> तद्वादशमहाशक्तिरश्मिचक्रेश्वरं; p84 v2.9: the conjunct after त is one द्व glyph, identical in build to the certain द्व of तद्विपरीतकम् (same page, v2.6) and द्वितीयमाह्निकम्; no second द. Printed तद्वादश: द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint"
   ],
   "footnotes": [],
+  "settled": [
+   "d001"
+  ],
   "source_unit_A": 51
  },
  {
@@ -893,6 +899,9 @@
    "established d002: B -> संजिहीर्षेत; p85 v2.12: over ष one plain e-stroke plus the repha hook (as the repha of पूर्णतां, same line); not the stacked double stroke of the ai-sign in संघजैरेक / क्रमैक्यं on the same page"
   ],
   "footnotes": [],
+  "settled": [
+   "d002"
+  ],
   "source_unit_A": 54
  },
  {
@@ -927,6 +936,9 @@
    "established d003: B -> तत्रोत्तरोत्तरावेशभेदात्पञ्चोत्तरं; p85 v2.14: the conjunct has the ञ-head with flat base of the certain ञ्च in पञ्च भूतानि / पञ्चधा (p86), not the long slanting bar of the certain श्च in पश्चाद्ग्रस्त (p85 first line)"
   ],
   "footnotes": [],
+  "settled": [
+   "d003"
+  ],
   "source_unit_A": 56
  },
  {
@@ -1060,6 +1072,9 @@
    "established d004: B -> बाह्येदानीं; p86 v3.1: counter split by the inner diagonal into an upper-right wedge and a small lower-left hole, as in the certain ब of बीजकम्/बोधमयः/सबाह्य (p85); certain व on p86 (एवम्, शिवता) has one wide oval counter (about 21 px vs about 10 px wide at 300 dpi). No sic (pass A's sic note withdrawn)"
   ],
   "footnotes": [],
+  "settled": [
+   "d004"
+  ],
   "source_unit_A": 64
  },
  {
@@ -1077,6 +1092,9 @@
    "established d005: B -> बाह्यो; p86 v3.2: diagonal-cut counter with a separate small lower-left hole, the ब pattern (cf. certain ब p85); not the single wide oval of certain व (एवम्, शिवता p86). No sic"
   ],
   "footnotes": [],
+  "settled": [
+   "d005"
+  ],
   "source_unit_A": 65
  },
  {
@@ -1174,6 +1192,9 @@
    "established d006: B -> बाह्यं; p86 v3.8: upper-right wedge plus a small separate lower-left hole (about 8 px), the ब pattern; certain व on the page has a single oval about 21 px wide. No sic"
   ],
   "footnotes": [],
+  "settled": [
+   "d006"
+  ],
   "source_unit_A": 71
  },
  {
@@ -1381,6 +1402,9 @@
    "established d007: A -> स्वयमेवाववुध्यते; p87 v3.20: the letter before ु has one undivided wide oval counter, the same as the certain व of अव- immediately before it and of शिवेन वा (same page), and lacks the split counter of ब (d006, बीजकम्). Printed वाववुध्यते; sic (expected वावबुध्यते); a worn ब cannot be excluded at 96 ppi"
   ],
   "footnotes": [],
+  "settled": [
+   "d007"
+  ],
   "source_unit_A": 83
  },
  {
@@ -1678,6 +1702,9 @@
    "established d008: B -> धीप्राणसंवन्धादान्तराद्बाह्यतोऽपि; p89 v3.38: the lower member of the conjunct has a counter split into two holes (ब), unlike the single slit of the certain द्व in पूरयेद्विधिम् (same page). Only द्व/द्ब settled here; the agreed संवन्ध (both passes; single diagonal slit, between व and ब) is left as both passes read it, flagged for the human proofreader"
   ],
   "footnotes": [],
+  "settled": [
+   "d008"
+  ],
   "source_unit_A": 101
  },
  {

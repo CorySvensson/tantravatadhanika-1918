@@ -48,6 +48,7 @@ for i, d in dec.items():
     if n not in by_n:
         die(f'{i}: unit {n} not in pass A')
     u = by_n[n]
+    u.setdefault('settled', []).append(i)   # every decision taken on this unit, including those where pass A stood
     if i.startswith('d'):
         if i in diffs and (diffs[i]['passA'] != d['passA'] or diffs[i]['passB'] != d['passB']):
             die(f'{i}: decisions.tsv does not match differences.tsv')
