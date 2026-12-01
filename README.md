@@ -29,6 +29,7 @@ The git history of this repository is part of the evidence: every transcription 
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
 - **The scan used is low resolution (about 96 pixels per inch); we have not found a better one.** Letters that look alike in this type (व/ब, the प्त ligature and स) were decided by comparison with certain letters on the same page; the decisions and crops are in `compare/`. A better scan or the printed volume would settle them more firmly.
 - Scan page 90, after the work's closing line, holds three numbered stanzas that cannot be read in this scan. Their author is not identified (in KSTS XX the editor's three closing verses stand in the same place, signed तिलकम्); they are not transcribed.
+- A machine OCR comparison (Surya, an open-source OCR program) was used only to point to unexpected letters, which were then re-read on the page; see `CHANGELOG.md`.
 - Third-party e-text readings are not reproduced.
 
 ## Report a correction
