@@ -1,4 +1,4 @@
-Tantravaṭadhānikā of Abhinavagupta, as printed in Kashmir Series of Texts and Studies XXIV (Bombay 1918), ed. Mukund Rām Shāstrī.
+Tantravaṭadhānikā of Abhinavagupta, as printed in Kashmir Series of Texts and Studies XXIV (Bombay 1918), ed. Mukunda Rāma Śāstrī.
 Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
 
 श्रीसंविद्वपुषे शंकराय नमः

@@ -7,9 +7,9 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the Tantravaṭadhānikā of Abhinavagupta, as printed in Kashmir Series of Texts and Studies XXIV (Srinagar, printed at Bombay, 1918), edited by Mukund Rām Shāstrī (died 1921). The print is in the public domain.
+A letter-by-letter transcription of the Tantravaṭadhānikā of Abhinavagupta, as printed in Kashmir Series of Texts and Studies XXIV (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title page spells the name Mukund Rām Shāstrī). The print is in the public domain.
 
-It records what is printed: misprints are kept and marked *sic* with the expected form; the editor's nine footnotes (manuscript readings and one note on the author's identity) are kept in `established/text.json`. It is not a translation and not a critical edition (a critical edition of this work exists separately; its readings are not used here).
+It records what is printed: misprints are kept and marked *sic* with the expected form; the editor's nine footnotes (manuscript readings and one note on the author's identity) are kept in `established/text.json`. It is not a translation and not a critical edition (a critical edition by Francesco Sferra, 2001, exists; its readings are not used here).
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`).
 
@@ -27,8 +27,8 @@ The git history of this repository is part of the evidence: every transcription 
 
 ## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
-- **The only available scan is low resolution (about 96 pixels per inch).** Letters that look alike in this type (व/ब, the प्त ligature and स) were decided by comparison with certain letters on the same page; the decisions and crops are in `compare/`. A better scan or the printed volume would settle them more firmly.
-- Scan page 90, after the work's closing line, holds three numbered stanzas (the editor's or the series' closing verses, as in the companion volumes) that cannot be read in this scan; they are not part of the work and are not transcribed.
+- **The scan used is low resolution (about 96 pixels per inch); we have not found a better one.** Letters that look alike in this type (व/ब, the प्त ligature and स) were decided by comparison with certain letters on the same page; the decisions and crops are in `compare/`. A better scan or the printed volume would settle them more firmly.
+- Scan page 90, after the work's closing line, holds three numbered stanzas that cannot be read in this scan. Their author is not identified (in KSTS XX the editor's three closing verses stand in the same place, signed तिलकम्); they are not transcribed.
 - Third-party e-text readings are not reproduced.
 
 ## Report a correction

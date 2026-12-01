@@ -5,7 +5,7 @@ Decisions are taken from the page images of `source/scan.pdf` only. Each reading
 ## Reading what the page shows
 
 - The scan is about 96 ppi. Crops are rendered at 300 dpi (`pdftoppm -r 300 -x -y -W -H`) for convenience only; they add no detail.
-- A doubtful letter is decided by comparing it with letters whose identity is certain from the same page (or, where the page has none, the facing page), never by what the Sanskrit should be.
+- A doubtful letter is decided by comparing it with letters whose identity is certain from the same page (or, where the page has none, the facing page), not by what the Sanskrit should be. (The model that transcribed may still carry an expectation of the text; that is why version 1.0 needs an outside human proofreader.)
 - व/ब: in this type ब has an inner diagonal that cuts its counter into an upper-right wedge and a small lower-left hole; व has one wide undivided oval counter. `compare/tools/counter_ascii.py` and `compare/tools/counter_holes.py` print the counter shapes from the crops.
 - A misprint is kept as printed and marked sic in the unit notes; the expected form is given in the note only.
 

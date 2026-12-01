@@ -1,6 +1,6 @@
 # Pointer cross-check (KSTS XXIV, Tantravaṭadhānikā)
 
-An outside e-text of a different (critical) edition was compared with `established/text.json` outside this repository and used **only as a pointer** to places worth re-reading on the page. No reading was taken from it and none of its text is reproduced here. Every decision below is read from `source/scan.pdf` alone (crops at 300 dpi with `pdftoppm -r 300 -x -y -W -H`, in `compare/crops_pointer/`; the scan is about 96 ppi, so crops add no detail).
+An outside e-text of a different (critical) edition (Francesco Sferra's, on GRETIL) was compared with `established/text.json` outside this repository and used **only as a pointer** to places worth re-reading on the page. No reading was taken from it and none of its text is reproduced here. Every decision below is read from `source/scan.pdf` alone (crops at 300 dpi with `pdftoppm -r 300 -x -y -W -H`, in `compare/crops_pointer/`; the scan is about 96 ppi, so crops add no detail).
 
 ## Units re-read (letter by letter, scan page)
 
